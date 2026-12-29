@@ -3105,11 +3105,6 @@ html[lang=te] .v3hl small{letter-spacing:0;font-size:12px}
 .h2b{color:var(--v3ink)!important}
 @media(min-width:1100px){.h2grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}.h2grid>.h2c:nth-child(3),.h2grid>.h2c:nth-child(8),.h2grid>.h2c:nth-child(9){grid-column:span 2}}
 .h2more button{min-height:42px}
-/* invite card */
-.v3inv{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;margin-top:16px;padding:16px 18px;border-radius:var(--v3r);background:linear-gradient(135deg,color-mix(in srgb,#25d366 14%,var(--v3card)),var(--v3card));border:1px solid var(--v3line);box-shadow:var(--v3sh)}
-.v3inv .ic{width:48px;height:48px;border-radius:16px;background:#25d366;color:#fff;display:grid;place-items:center}.v3inv .ic svg{width:28px;height:28px;fill:currentColor}
-.v3inv b{display:block;font-size:16px}.v3inv span{display:block;font-size:14px;color:var(--v3soft)}
-@media(max-width:560px){.v3inv{grid-template-columns:auto minmax(0,1fr)}.v3inv .v3btn{grid-column:1/-1;justify-content:center}}
 /* theme setting */
 .nwhen b{color:var(--v3ink);font-weight:700}
 .v3set{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;margin:0 0 16px;padding:16px 18px;border-radius:var(--v3r);background:var(--v3card);border:1px solid var(--v3line);box-shadow:var(--v3sh)}
@@ -3219,8 +3214,7 @@ const dateStr=()=>new Date().toLocaleDateString(TF.te?'te-IN':'en-GB',{weekday:'
 /* ---------- home spotlight ---------- */
 const home=document.getElementById('home');
 const spot=document.createElement('section');spot.className='v3spot';spot.setAttribute('aria-label',T('Today','ఈ రోజు'));
-const inv=document.createElement('div');inv.className='v3inv';
-if(home){const w=home.querySelector('.wrap');const top=w&&w.querySelector('.h2top');(top||w.firstChild).after(spot);const mr=w.querySelector('#h2more');if(mr)mr.after(inv)}
+if(home){const w=home.querySelector('.wrap');const top=w&&w.querySelector('.h2top');(top||w.firstChild).after(spot);}
 const draw=()=>{if(!home)return;const {s,nf,dn,hl}=info(),n=newCount();
  const pills=[`<span class="v3pill" title="${esc(T('Days in a row you opened the app','వరుసగా యాప్ తెరిచిన రోజులు'))}">${ic('flame')}${st.n} ${st.n===1?T('day','రోజు'):T('days in a row','రోజులు వరుసగా')}</span>`];
  if(n)pills.push(`<button type="button" class="v3pill new" data-go="news">${ic('bell')}${n} ${T('new stories','కొత్త వార్తలు')}</button>`);
@@ -3232,7 +3226,6 @@ const draw=()=>{if(!home)return;const {s,nf,dn,hl}=info(),n=newCount();
  <div class="v3mid"><div class="v3pan">${pan}</div>${ring}</div>
  ${hl?`<button type="button" class="v3hl" data-go="news"><small>${T('Today’s highlight','నేటి ముఖ్యాంశం')}</small><span>${esc(TF.te&&hl.title_te?hl.title_te:hl.title)}</span></button>`:''}
  <div class="v3act"><button type="button" class="v3btn pri" id="v3card">${LOGO?`<img class="v3logo" src="${LOGO}" alt="">`:ic('share')}${T('Share today’s card','నేటి కార్డు షేర్ చేయండి')}</button><a class="v3btn wa" href="${waInvite()}" target="_blank" rel="noopener">${WA}${T('Invite family','కుటుంబాన్ని ఆహ్వానించండి')}</a></div>`;
- inv.innerHTML=`<span class="ic">${WA}</span><span><b>${T('Bring the family on board','కుటుంబాన్ని కలుపుకోండి')}</b><span>${T('Send the app to your family WhatsApp group. Everyone gets the same panchangam, festival dates and news.','మీ కుటుంబ వాట్సాప్ గ్రూప్‌కు యాప్ పంపండి. అందరికీ ఒకే పంచాంగం, పండుగ తేదీలు, వార్తలు.')}</span></span><a class="v3btn wa" href="${waInvite()}" target="_blank" rel="noopener">${WA}${T('Send invite','ఆహ్వానం పంపండి')}</a>`;
  tickClock()};
 const tickClock=()=>{const c=document.getElementById('v3clk');if(c)c.textContent=new Date().toLocaleTimeString(TF.te?'te-IN':'en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Asia/Kolkata'})+' IST'};
 setInterval(()=>{if(home&&!home.hidden)tickClock()},15000);
