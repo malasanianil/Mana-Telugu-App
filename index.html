@@ -3086,6 +3086,7 @@ html[lang=te] .v3hl small{letter-spacing:0;font-size:12px}
 .v3act{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .v3btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;border:0;font-weight:700;font-size:14px;line-height:1;font-family:inherit;cursor:pointer;text-decoration:none}
 .v3btn svg{width:18px;height:18px}
+.v3btn .v3logo{width:26px;height:26px;border-radius:7px;flex:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
 .v3btn.pri{background:#fff;color:#9f1239;box-shadow:0 6px 16px rgba(0,0,0,.18)}
 .v3btn.pri svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .v3btn.wa{background:#25d366;color:#06331a}
@@ -3156,6 +3157,7 @@ html[lang=te] .v3hl small{letter-spacing:0;font-size:12px}
 /* ================= v3: daily hooks, share and invite, theme ================= */
 {
 const TF=window.TF,URL_APP='https://manateluguapp.com/';
+const LOGO=(document.querySelector('link[rel=apple-touch-icon]')||document.querySelector('link[rel=icon]')||{}).href||'';
 const T=(en,te)=>TF.te?te:en;
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -3195,7 +3197,7 @@ const markSeen=()=>{if(document.body.dataset.scr==='news'&&seen!==maxAt){seen=ma
 window.addEventListener('hashchange',()=>setTimeout(()=>{markSeen();if(document.body.dataset.scr==='home')draw()},50));
 
 /* ---------- share helpers ---------- */
-const shareText=async(title,text)=>{const full=`${text}\n\n${T('Mana Telugu App','మన తెలుగు యాప్')}: ${URL_APP}`;
+const shareText=async(title,text)=>{const full=`${text}\n\n━━━━━━━━━━━━\n📱 *${T('Mana Telugu App','మన తెలుగు యాప్')}* — ${T('News · Learn Telugu · Spiritual · Vedas · Directory','వార్తలు · తెలుగు నేర్చుకోండి · ఆధ్యాత్మికం · వేదాలు · డైరెక్టరీ')}\n✅ ${T('Free · works without internet','ఉచితం · ఇంటర్నెట్ లేకపోయినా పనిచేస్తుంది')}\n👉 ${URL_APP}`;
  if(navigator.share){try{await navigator.share({title,text:full});return}catch(e){if(e&&e.name==='AbortError')return}}
  window.open('https://wa.me/?text='+encodeURIComponent(full),'_blank','noopener')};
 const inviteText=()=>T('I use Mana Telugu App for the daily panchangam, festival dates, Akashvani news, temple timings and more. Have a look:','రోజూ పంచాంగం, పండుగ తేదీలు, ఆకాశవాణి వార్తలు, గుడి సమయాలు అన్నీ మన తెలుగు యాప్‌లో చూస్తున్నాను. మీరూ చూడండి:');
@@ -3225,7 +3227,7 @@ const draw=()=>{if(!home)return;const {s,nf,dn,hl}=info(),n=newCount();
  spot.innerHTML=`<div class="v3row"><div><p class="v3hi">${greet()}</p><p class="v3date">${esc(dateStr())} · <b id="v3clk"></b></p></div><div class="v3pills">${pills.join('')}</div></div>
  <div class="v3mid"><div class="v3pan">${pan}</div>${ring}</div>
  ${hl?`<button type="button" class="v3hl" data-go="news"><small>${T('Today’s highlight','నేటి ముఖ్యాంశం')}</small><span>${esc(TF.te&&hl.title_te?hl.title_te:hl.title)}</span></button>`:''}
- <div class="v3act"><button type="button" class="v3btn pri" id="v3card">${ic('share')}${T('Share today’s card','నేటి కార్డు షేర్ చేయండి')}</button><a class="v3btn wa" href="${waInvite()}" target="_blank" rel="noopener">${WA}${T('Invite family','కుటుంబాన్ని ఆహ్వానించండి')}</a></div>`;
+ <div class="v3act"><button type="button" class="v3btn pri" id="v3card">${LOGO?`<img class="v3logo" src="${LOGO}" alt="">`:ic('share')}${T('Share today’s card','నేటి కార్డు షేర్ చేయండి')}</button><a class="v3btn wa" href="${waInvite()}" target="_blank" rel="noopener">${WA}${T('Invite family','కుటుంబాన్ని ఆహ్వానించండి')}</a></div>`;
  inv.innerHTML=`<span class="ic">${WA}</span><span><b>${T('Bring the family on board','కుటుంబాన్ని కలుపుకోండి')}</b><span>${T('Send the app to your family WhatsApp group. Everyone gets the same panchangam, festival dates and news.','మీ కుటుంబ వాట్సాప్ గ్రూప్‌కు యాప్ పంపండి. అందరికీ ఒకే పంచాంగం, పండుగ తేదీలు, వార్తలు.')}</span></span><a class="v3btn wa" href="${waInvite()}" target="_blank" rel="noopener">${WA}${T('Send invite','ఆహ్వానం పంపండి')}</a>`;
  tickClock()};
 const tickClock=()=>{const c=document.getElementById('v3clk');if(c)c.textContent=new Date().toLocaleTimeString(TF.te?'te-IN':'en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Asia/Kolkata'})+' IST'};
@@ -3237,6 +3239,7 @@ const sheet=document.createElement('div');sheet.className='v3sheet';sheet.hidden
 sheet.addEventListener('click',e=>{if(e.target===sheet||e.target.closest('.v3x'))sheet.hidden=true});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')sheet.hidden=true});
 const wrap=(c,text,x,y,maxW,lh,maxLines)=>{const words=String(text).split(/\s+/);let line='',n=0;for(let i=0;i<words.length;i++){const t=line?line+' '+words[i]:words[i];if(c.measureText(t).width>maxW&&line){if(n===maxLines-1){while(c.measureText(line+'…').width>maxW&&line.length)line=line.slice(0,-1);c.fillText(line+'…',x,y);return y+lh}c.fillText(line,x,y);y+=lh;n++;line=words[i]}else line=t}if(line){c.fillText(line,x,y);y+=lh}return y};
+const loadImg=src=>new Promise(r=>{if(!src)return r(null);const im=new Image();im.onload=()=>r(im);im.onerror=()=>r(null);im.src=src});
 const makeCard=async()=>{const {s,nf,dn,hl}=info(),te=TF.te,ff=te?'"Noto Sans Telugu","Hind Guntur",sans-serif':'"Bricolage Grotesque","Noto Sans Telugu",system-ui,sans-serif';
  try{await Promise.all(['800 60px "Noto Sans Telugu"','600 40px "Noto Sans Telugu"','800 60px "Bricolage Grotesque"'].map(f=>document.fonts.load(f)))}catch(e){}
  let logo=null;try{const l=document.querySelector('link[rel="apple-touch-icon"]')||document.querySelector('link[rel="icon"]');if(l){logo=new Image();logo.src=l.href;await logo.decode()}}catch(e){logo=null}
@@ -3276,7 +3279,14 @@ const openCard=async()=>{const cv=await makeCard();const url=cv.toDataURL('image
  sheet.innerHTML=`<div class="v3pane"><h3>${T('Today’s card','నేటి కార్డు')}<button type="button" class="v3x" aria-label="${T('Close','మూసివేయండి')}">×</button></h3><img src="${url}" alt="${esc(T('Today’s card with panchangam, festival countdown and highlight','పంచాంగం, పండుగ కౌంట్‌డౌన్, ముఖ్యాంశంతో నేటి కార్డు'))}"><div class="row">${file&&navigator.canShare&&navigator.canShare({files:[file]})?`<button type="button" class="v3btn pri" id="v3sf">${ic('share')}${T('Share image','చిత్రం షేర్ చేయండి')}</button>`:''}<a class="v3btn wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(cardText())}">${WA}${T('Send on WhatsApp','వాట్సాప్‌లో పంపండి')}</a></div><p>${T('To share the picture itself, press and hold it (or right-click) and save it, then attach it in WhatsApp.','చిత్రాన్ని షేర్ చేయాలంటే దానిపై నొక్కి పట్టి (లేదా రైట్-క్లిక్ చేసి) సేవ్ చేసి, వాట్సాప్‌లో జత చేయండి.')}</p></div>`;
  sheet.hidden=false;sheet.querySelector('.v3x').focus();
  const sf=sheet.querySelector('#v3sf');if(sf)sf.addEventListener('click',async()=>{try{await navigator.share({files:[file],title:T('Mana Telugu App','మన తెలుగు యాప్'),text:URL_APP})}catch(e){}})};
-const cardText=()=>{const {s,nf,dn,hl}=info(),te=TF.te;const L=[`${greet()}! ${dateStr()}`];if(s)L.push(`${T('Panchangam','పంచాంగం')}: ${s.tithi}, ${T('Nakshatra','నక్షత్రం')} ${s.nak}. ${T('Rahu kalam','రాహుకాలం')} ${s.rahu} (${s.city})`);if(nf)L.push(dn===0?`${T('Today','నేడు')}: ${te?nf.t:nf.n}`:`${dn} ${dn===1?T('day to','రోజులో'):T('days to','రోజుల్లో')} ${te?nf.t:nf.n}`);if(hl)L.push(`${T('Highlight','ముఖ్యాంశం')}: ${te&&hl.title_te?hl.title_te:hl.title}`);L.push('',T('Mana Telugu App: News · Learn Telugu · Spiritual · Intro to Vedas · Directory. Free, works without internet:','మన తెలుగు యాప్: వార్తలు · తెలుగు నేర్చుకోండి · ఆధ్యాత్మికం · వేదాల పరిచయం · డైరెక్టరీ. ఉచితం, ఇంటర్నెట్ లేకపోయినా పనిచేస్తుంది:'),URL_APP);return L.join('\n')};
+const cardText=()=>{const {s,nf,dn,hl}=info(),te=TF.te;const L=[`*${greet()}!* 🙏`,`_${dateStr()}_`];
+ if(s)L.push('',`🪔 *${T('Today’s Panchangam','ఈ రోజు పంచాంగం')}*`,s.tithi,`${T('Nakshatra','నక్షత్రం')} ${s.nak} · ${T('Rahu kalam','రాహుకాలం')} ${s.rahu} (${s.city})`);
+ if(nf)L.push('',dn===0?`🎉 *${T('Today','నేడు')}: ${te?nf.t:nf.n}*`:`🎉 *${dn} ${dn===1?T('day to','రోజులో'):T('days to','రోజుల్లో')} ${te?nf.t:nf.n}*`);
+ if(hl)L.push('',`📰 *${T('Today’s highlight','నేటి ముఖ్యాంశం')}*`,te&&hl.title_te?hl.title_te:hl.title);
+ L.push('','━━━━━━━━━━━━',`📱 *${T('Mana Telugu App','మన తెలుగు యాప్')}* — ${T('one app for every Telugu family','ప్రతి తెలుగు కుటుంబానికి ఒకే యాప్')}`,
+ `1️⃣ ${T('News','వార్తలు')}`,`2️⃣ ${T('Learn Telugu','తెలుగు నేర్చుకోండి')}`,`3️⃣ ${T('Spiritual','ఆధ్యాత్మికం')}`,`4️⃣ ${T('Intro to Vedas','వేదాల పరిచయం')}`,`5️⃣ ${T('Directory','డైరెక్టరీ')}`,
+ `✅ ${T('Free · works without internet · install it on your phone','ఉచితం · ఇంటర్నెట్ లేకపోయినా పనిచేస్తుంది · ఫోన్‌లో ఇన్‌స్టాల్ చేసుకోండి')}`,`👉 ${URL_APP}`,'',`_${T('Share it with your family and friends!','మీ కుటుంబం, స్నేహితులతో షేర్ చేయండి!')}_`);
+ return L.join('\n')};
 document.addEventListener('click',e=>{if(e.target.closest('#v3card'))openCard()});
 
 /* ---------- share button on every news item ---------- */
@@ -3329,5 +3339,4 @@ draw();badge();markSeen();
   }
 })();
 </script>
-</body>
-</html>
+</body></html>
