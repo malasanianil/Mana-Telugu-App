@@ -67,7 +67,8 @@ def check(updates, appdata, old, at):
     new_t, old_t = dt.datetime.fromisoformat(at), dt.datetime.fromisoformat(old["at"])
     if new_t < old_t:
         stop(f"the export ({at}) is older than the published news ({old['at']})")
-    if new_t > dt.datetime.now(IST) + dt.timedelta(hours=1):
+    # The 06:00 IST edition goes out the evening before in Europe, up to 5.5 hours early.
+    if new_t > dt.datetime.now(IST) + dt.timedelta(hours=6):
         stop(f"the export is dated in the future ({at})")
     # Old stories are pruned a few at a time. A big drop means the export was cut off.
     for name, new in (("updates", updates), ("appdata", appdata)):
