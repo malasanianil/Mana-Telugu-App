@@ -3359,6 +3359,144 @@ draw();badge();markSeen();
 }
 </script>
 
+<!-- ===== Daily paper: saves the day's news as a newspaper-style PDF ===== -->
+<style>
+.npbtn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:linear-gradient(90deg,#c8102e,#9f1239);color:#fff;font:700 15px/1.35 "Noto Sans Telugu","Hind Guntur",system-ui,sans-serif;text-align:left;cursor:pointer}
+.npbtn:disabled{opacity:.7;cursor:progress}.npbtn svg{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.npnote{font-size:13px;color:var(--soft);margin:6px 0 0}
+.np .v3pane img{max-height:52vh;object-fit:cover;object-position:top;border-radius:8px;background:#fff}
+.np .row .npsave{background:linear-gradient(90deg,#c8102e,#9f1239);color:#fff}
+</style>
+<script>
+{
+const TF=window.TF,sec=document.getElementById('updates'),lede=sec&&sec.querySelector('.lede');
+if(TF&&lede){
+const T=(en,te)=>TF.te?te:en;
+const SITE='manateluguapp.com',IST='Asia/Kolkata';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* ---------- which stories make up the day ---------- */
+const DAY=864e5,ms=i=>Date.parse(i.at||`${i.date}T06:00:00+05:30`)||0;
+const paper=()=>{const sn=window.__SNAP&&window.__SNAP(),U=(sn&&sn.updates)||[];
+ const tr=U.filter(i=>i.kind==='trend'&&i.title),mx=Math.max(0,...tr.map(ms));if(!mx)return null;
+ // the newest edition and the one before it: a full day, whichever edition came last
+ const st=tr.filter(i=>ms(i)>mx-DAY).sort((a,b)=>ms(b)-ms(a)||(b.alert?1:0)-(a.alert?1:0)||(a.order||99)-(b.order||99));
+ const lead=st.find(i=>i.alert&&ms(i)===mx)||st.find(i=>i.topic==='local'&&ms(i)===mx)||st[0];
+ const dd=U.filter(i=>i.kind==='day'&&i.date).map(i=>i.date).sort().pop();
+ const date=new Intl.DateTimeFormat('en-CA',{timeZone:IST}).format(mx);
+ return {mx,date,lead,rest:st.filter(i=>i!==lead),brief:dd===date?U.filter(i=>i.kind==='day'&&i.date===dd).sort((a,b)=>(a.order||99)-(b.order||99)):[]}};
+const SECT=[
+ ['ap','Andhra Pradesh','ఆంధ్రప్రదేశ్',i=>i.region==='ap'],['tg','Telangana','తెలంగాణ',i=>i.region==='tg'],['both','Andhra Pradesh and Telangana','ఆంధ్రప్రదేశ్, తెలంగాణ',i=>i.region==='both'],
+ ['ent','Movies and OTT','సినిమా, OTT',i=>i.topic==='ent'],['world','World','ప్రపంచం',i=>i.region==='world'],['india','India','భారత్',()=>true]];
+const ORDER=['ap','tg','both','india','world','ent'];
+const TOPIC={ent:['Movies & OTT','సినిమా & OTT'],local:['Local','స్థానికం'],weather:['Weather','వాతావరణం'],politics:['Politics','రాజకీయం'],world:['World','ప్రపంచం'],edu:['Education','చదువు'],jobs:['Jobs','ఉద్యోగాలు'],life:['Lifestyle','జీవనశైలి']};
+const pick=(i,f)=>(TF.te&&i[f+'_te'])||i[f]||'';
+const dfmt=(d,o)=>new Date(d).toLocaleDateString(TF.loc(),{timeZone:IST,...o});
+/* ---------- page: A4 at 200 dpi, two wide columns so one column fills a phone screen when zoomed ---------- */
+const W=1654,H=2339,MX=78,GAP=56,CW=(W-2*MX-GAP)/2,BOT=H-150,INK='#1c1714',SOFT='#5d534c',RED='#b30f2a';
+const TEF='"Noto Sans Telugu","Hind Guntur",sans-serif',SERIF='Georgia,"Noto Serif","Times New Roman",serif';
+const F=(w,s,head)=>`${w} ${s}px ${TF.te?TEF:head?`"Bricolage Grotesque",${TEF}`:`${SERIF},${TEF}`}`;
+const NAME=s=>`400 ${s}px Ramabhadra,${TEF}`;
+const mc=document.createElement('canvas').getContext('2d');
+const lines=(t,font,w)=>{mc.font=font;const out=[];let l='';String(t).split(/\s+/).filter(Boolean).forEach(x=>{const u=l?l+' '+x:x;if(l&&mc.measureText(u).width>w){out.push(l);l=x}else l=u});if(l)out.push(l);return out};
+/* An atom is one unbreakable strip of a column. keep = stay with the next atom; gap = dropped at the top of a column. */
+const text=(t,font,lh,o={})=>lines(t,font,(o.w||CW)-(o.in||0)).map(l=>({h:lh,keep:!!o.keep,url:o.url,draw:(c,x,y)=>{if(o.bar){c.fillStyle=o.bar;c.fillRect(x,y+3,6,lh)}c.font=font;c.fillStyle=o.col||INK;c.fillText(l,x+(o.in||0),y+lh*.72)}}));
+const space=(h,keep)=>({h,keep,gap:1,draw(){}});
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}};
+const web=u=>/^https?:\/\//.test(u||'')?u:'';
+const source=(i,w)=>{const pub=i.pub&&!isNaN(Date.parse(i.pub))?`${T('published','ప్రచురణ')} ${dfmt(i.pub+'T12:00:00+05:30',{day:'numeric',month:'short',year:'numeric'})}`:'';
+ const s=text([T('Summary','సారాంశం'),T('Source: ','మూలం: ')+(i.src||host(i.url)),pub,host(i.url)].filter(Boolean).join(' · '),F(400,22),34,{col:SOFT,keep:true,url:web(i.url),w});
+ if(web(i.url2))s.push(...text(`${T('Second source','రెండో మూలం')}: ${host(i.url2)}`,F(400,22),34,{col:SOFT,keep:true,url:i.url2,w}));
+ s[s.length-1].keep=false;return s};
+const bodyOf=(i,fs,lh)=>{const b=text(pick(i,'body'),F(400,fs),lh);b.forEach((a,n)=>{a.keep=n===0||n>=b.length-2});
+ const facts=(Array.isArray(i.facts)?i.facts:[]).slice(0,3).filter(x=>x&&x.v).flatMap(x=>text(`${x.v} · ${(TF.te&&x.l_te)||x.l||''}`,F(700,26),40,{in:20,bar:RED,keep:true}));
+ const fam=i.family?text(`${T('For your family: ','మీ కుటుంబానికి: ')}${pick(i,'family')}`,F(400,27),42,{in:20,bar:'#d99a00',keep:true}):[];
+ return [...b,...(facts.length?[space(8,true),...facts]:[]),...(fam.length?[space(8,true),...fam]:[]),space(6,true),...source(i)]};
+const kicker=i=>[...new Set([i.alert?T('Take note','గమనించండి'):'',(TOPIC[i.topic]||[])[TF.te?1:0],i.place])].filter(Boolean).join(' · ');
+const story=i=>{const k=kicker(i);return [...(k?text(k,F(700,22),36,{col:RED,keep:true}):[]),...text(pick(i,'title'),F(700,38,1),TF.te?56:48,{keep:true}),space(6,true),...bodyOf(i,30,46),space(16,true),{h:2,gap:1,draw:(c,x,y)=>{c.fillStyle='#cfc6bd';c.fillRect(x,y,CW,2)}},space(18)]};
+const heading=t=>[space(8,true),{h:66,keep:true,draw:(c,x,y)=>{c.fillStyle=INK;c.fillRect(x,y,CW,54);c.fillStyle='#fff';c.font=F(700,30,1);c.fillText(t,x+18,y+38)}},space(8,true)];
+const panchangam=date=>{let s=null;try{s=window.TCAL&&window.TCAL.summary(window.TCAL.loc)}catch(e){}
+ if(!s||new Intl.DateTimeFormat('en-CA',{timeZone:s.tz}).format(new Date())!==date)return [];
+ const f=(l,v)=>text(`${l}: ${v}`,F(400,26),41,{in:24,w:CW-24});
+ return [space(14),...text(`${T('Panchangam','పంచాంగం')} · ${s.city}`,F(700,30,1),48,{in:24,col:RED}),...text(s.tithi,F(700,28),44,{in:24,w:CW-24}),...f(T('Nakshatra','నక్షత్రం'),s.nak),...f(T('Sunrise, sunset','సూర్యోదయం, సూర్యాస్తమయం'),`${s.rise}, ${s.set}`),...f(T('Rahu kalam','రాహుకాలం'),s.rahu)]};
+const highlights=(L)=>L.length?[...text(T('Highlights','ముఖ్యాంశాలు'),F(700,30,1),48,{in:24,col:RED}),...L.flatMap(i=>text('• '+pick(i,'title'),F(700,27),42,{in:24,w:CW-24,url:web(i.url)})),...text(T('Source: ','మూలం: ')+[...new Set(L.map(i=>i.src).filter(Boolean))].join('; '),F(400,20),31,{in:24,w:CW-24,col:SOFT})]:[];
+/* Fill two columns from atom n on; returns what was placed and the first atom that did not fit. */
+const fill=(A,n,top,bot)=>{const put=[];for(let col=0;col<2;col++){const t0=top[col];let y=t0;const x=MX+col*(CW+GAP);
+  while(n<A.length){if(y===t0&&A[n].gap){n++;continue}let e=n,h=A[n].h;while(A[e].keep&&e+1<A.length){e++;h+=A[e].h}
+   if(!A[n].gap&&y+h>bot&&!(y===t0&&h>bot-138))break; // a block taller than a column is split rather than lost
+   if(y+A[n].h>bot){if(A[n].gap){n++;continue}break}
+   put.push([A[n],x,y]);y+=A[n].h;n++;
+   while(n<=e&&n<A.length&&y+A[n].h<=bot){put.push([A[n],x,y]);y+=A[n].h;n++}}}
+ return {put,n}};
+const newPage=()=>{const cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d');c.fillStyle='#fffdf8';c.fillRect(0,0,W,H);return {cv,c,links:[]}};
+const stamp=(p,put,w=CW)=>put.forEach(([a,x,y])=>{a.draw(p.c,x,y);if(a.url)p.links.push([x,y,w,a.h,a.url])});
+const stack=(A,x,y)=>{const put=[];A.forEach(a=>{put.push([a,x,y]);y+=a.h});return [put,y]};
+const foot=(p,n)=>{const c=p.c;c.fillStyle=INK;c.fillRect(MX,H-118,W-2*MX,3);c.textAlign='left';c.fillStyle=SOFT;c.font=F(400,21);
+ c.fillText(T('Not an official government or party service. Summaries are in our own words; tap a source to read the original.','ఇది ప్రభుత్వ లేదా పార్టీ అధికారిక సేవ కాదు. సారాంశాలు మా సొంత మాటల్లో రాసినవి; అసలు వార్తకు మూలంపై నొక్కండి.'),MX,H-80);
+ c.fillStyle=INK;c.font=F(700,22);c.fillText(SITE,MX,H-44);p.links.push([MX,H-72,320,40,`https://${SITE}/`]);c.textAlign='right';c.fillText(T(`Page ${n}`,`పేజీ ${n}`),W-MX,H-44);c.textAlign='left'};
+const fonts=async t=>{const f=['400 30px "Noto Sans Telugu"','700 30px "Noto Sans Telugu"','400 60px Ramabhadra','800 30px "Bricolage Grotesque"'];
+ await Promise.race([Promise.all(f.map(x=>document.fonts.load(x,t).catch(()=>{}))),new Promise(r=>setTimeout(r,5000))])};
+const compose=async(P,emit)=>{
+ await fonts('మన తెలుగు యాప్ Aa1 '+[P.lead,...P.rest].slice(0,8).map(i=>pick(i,'title')+pick(i,'body')).join(' '));
+ const long=dfmt(P.mx,{weekday:'long',day:'numeric',month:'long',year:'numeric'}),hr=+new Date(P.mx).toLocaleString('en-GB',{hour:'2-digit',hourCycle:'h23',timeZone:IST});
+ let p=newPage(),c=p.c,y;
+ // masthead
+ c.textAlign='center';c.fillStyle=RED;c.font=NAME(118);c.fillText('మన తెలుగు యాప్',W/2,176);c.textAlign='left';
+ c.fillStyle=INK;c.fillRect(MX,216,W-2*MX,5);c.fillRect(MX,274,W-2*MX,2);c.font=F(700,25);c.fillText(long,MX,256);
+ c.textAlign='center';c.fillText(T('Daily paper','నేటి పేపర్'),W/2,256);c.textAlign='right';c.fillText(hr>=12?T('Evening edition','సాయంత్రం ఎడిషన్'):T('Morning edition','ఉదయం ఎడిషన్'),W-MX,256);c.textAlign='left';
+ // lead story beside the highlights box
+ let put;[put,y]=stack([...text(kicker(P.lead),F(700,26),42,{col:RED,w:W-2*MX}),...text(pick(P.lead,'title'),F(700,62,1),TF.te?90:76,{w:W-2*MX}),space(12)],MX,292);stamp(p,put);
+ const [lp,ly]=stack(bodyOf(P.lead,33,51),MX,y);stamp(p,lp);
+ const side=[...highlights(P.brief),...panchangam(P.date)];let ry=y;
+ if(side.length){const X=MX+CW+GAP,hh=side.reduce((a,b)=>a+b.h,0)+36;c.fillStyle='#f4ece0';c.fillRect(X,y,CW,hh);c.fillStyle=RED;c.fillRect(X,y,CW,5);const [sp]=stack(side,X,y+18);stamp(p,sp);ry=y+hh}
+ let top=[ly+26,ry+(side.length?26:0)],from=y; // stories carry on under the lead and under the box
+ // the rest, section by section
+ const by={};P.rest.forEach(i=>{const k=SECT.find(s=>s[3](i))[0];(by[k]=by[k]||[]).push(i)});
+ const A=ORDER.filter(k=>by[k]).flatMap(k=>{const s=SECT.find(x=>x[0]===k);return [...heading(T(s[1],s[2])),...by[k].flatMap(story)]});
+ let n=0,no=1;
+ for(;;){let r=fill(A,n,top,BOT),b=BOT;
+  if(r.n>=A.length)for(let t=Math.max(...top)+200;t<BOT;t+=24){const q=fill(A,n,top,t);if(q.n>=A.length){r=q;b=t;break}} // even out the last page
+  stamp(p,r.put);if(r.put.length){p.c.fillStyle='#b9aea4';p.c.fillRect(W/2-1,from,2,Math.max(...r.put.map(([a,,v])=>v+a.h))-from)}
+  foot(p,no);await emit(p);if(r.n>=A.length||(r.n===n&&no>1))break;n=r.n;no++;
+  p=newPage();c=p.c;c.fillStyle=RED;c.font=NAME(38);c.fillText('మన తెలుగు యాప్',MX,92);c.textAlign='right';c.fillStyle=INK;c.font=F(700,24);c.fillText(long,W-MX,90);c.textAlign='left';c.fillRect(MX,112,W-2*MX,4);top=[138,138];from=138}
+ return `${T('Mana Telugu App daily paper','మన తెలుగు యాప్ నేటి పేపర్')} · ${long}`};
+/* ---------- a small PDF writer: one picture per page, so Telugu letters look right in every reader ---------- */
+const pdf=(pages,title)=>{const enc=new TextEncoder(),parts=[],off=[];let len=0;const K=595.276/W,PH=H*K;
+ const w=b=>{const u=typeof b==='string'?enc.encode(b):b;parts.push(u);len+=u.length};
+ const obj=(n,...b)=>{off[n]=len;w(`${n} 0 obj\n`);b.forEach(w);w('\nendobj\n')};
+ const hex='FEFF'+[...Array(title.length).keys()].map(i=>title.charCodeAt(i).toString(16).padStart(4,'0')).join('');
+ const uri=u=>{try{u=new URL(u).href}catch(e){}return u.replace(/[\\()]/g,'\\$&')},f=v=>v.toFixed(2);
+ w('%PDF-1.4\n%');w(new Uint8Array([226,227,207,211,10]));
+ obj(1,`<</Type/Catalog/Pages 2 0 R/Lang(${TF.te?'te':'en'})/ViewerPreferences<</DisplayDocTitle true>>>>`);
+ obj(2,`<</Type/Pages/Count ${pages.length}/Kids[${pages.map((_,i)=>`${4+i*3} 0 R`).join(' ')}]>>`);obj(3,`<</Title<${hex}>/Creator(${SITE})>>`);
+ pages.forEach((p,i)=>{const n=4+i*3,s=`q ${f(W*K)} 0 0 ${f(PH)} 0 0 cm /I Do Q`;
+  obj(n,`<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${f(W*K)} ${f(PH)}]/Resources<</XObject<</I ${n+1} 0 R>>>>/Contents ${n+2} 0 R/Annots[${p.links.map(([x,y,a,h,u])=>`<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[${f(x*K)} ${f(PH-(y+h)*K)} ${f((x+a)*K)} ${f(PH-y*K)}]/A<</S/URI/URI(${uri(u)})>>>>`).join('')}]>>`);
+  obj(n+1,`<</Type/XObject/Subtype/Image/Width ${W}/Height ${H}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${p.jpg.length}>>stream\n`,p.jpg,'\nendstream');
+  obj(n+2,`<</Length ${s.length}>>stream\n${s}\nendstream`)});
+ const x=len,N=4+pages.length*3;w(`xref\n0 ${N}\n0000000000 65535 f \n`);for(let i=1;i<N;i++)w(`${String(off[i]).padStart(10,'0')} 00000 n \n`);
+ w(`trailer\n<</Size ${N}/Root 1 0 R/Info 3 0 R>>\nstartxref\n${x}\n%%EOF`);return new Blob(parts,{type:'application/pdf'})};
+const make=async()=>{const P=paper();if(!P)throw new Error('no news');const pages=[];let cover='';
+ const title=await compose(P,async p=>{const b=await new Promise((r,j)=>p.cv.toBlob(x=>x?r(x):j(new Error('jpeg')),'image/jpeg',.8));if(!cover)cover=URL.createObjectURL(b);
+  pages.push({jpg:new Uint8Array(await b.arrayBuffer()),links:p.links});p.cv.width=p.cv.height=0});
+ return {file:new File([pdf(pages,title)],`Mana-Telugu-Paper-${P.date}-${TF.te?'te':'en'}.pdf`,{type:'application/pdf'}),title,cover,n:pages.length}};
+/* ---------- button and sheet ---------- */
+const row=document.createElement('div'),btn=document.createElement('button'),note=document.createElement('p');
+btn.type='button';btn.className='npbtn';btn.id='npmake';note.className='npnote';note.setAttribute('aria-live','polite');row.append(btn,note);lede.after(row);
+const ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 8.5h7M7 12h3M12 12h2M7 15.5h7"/></svg>';
+const label=(on,msg)=>{btn.disabled=!!on;btn.innerHTML=ICON+`<span>${on?T('Making the paper…','పేపర్ తయారవుతోంది…'):T('Save today’s paper (PDF)','నేటి పేపర్ సేవ్ చేయండి (PDF)')}</span>`;note.textContent=msg||T('The day’s news in one file. Read it any time without internet.','రోజు వార్తలన్నీ ఒకే ఫైల్‌లో. ఇంటర్నెట్ లేకపోయినా ఎప్పుడైనా చదవండి.')};
+const sheet=document.createElement('div');sheet.className='v3sheet np';sheet.hidden=true;sheet.setAttribute('role','dialog');sheet.setAttribute('aria-modal','true');document.body.append(sheet);
+let urls=[];const close=()=>{if(sheet.hidden)return;sheet.hidden=true;btn.focus()};
+const show=d=>{urls.forEach(u=>URL.revokeObjectURL(u));const u=URL.createObjectURL(d.file);urls=[u,d.cover];
+ const can=!!(navigator.canShare&&navigator.canShare({files:[d.file]})),mb=(d.file.size/1048576).toFixed(1);
+ sheet.setAttribute('aria-label',d.title);
+ sheet.innerHTML=`<div class="v3pane"><h3><span>${T('Today’s paper is ready','నేటి పేపర్ సిద్ధం')}</span><button type="button" class="v3x" aria-label="${T('Close','మూసివేయండి')}">×</button></h3><img src="${d.cover}" alt="${esc(d.title)}"><div class="row"><a class="v3btn npsave" href="${u}" download="${d.file.name}">${T('Save PDF','PDF సేవ్ చేయండి')}</a>${can?`<button type="button" class="v3btn npshare">${T('Share','షేర్ చేయండి')}</button>`:''}</div><p>${T(`${d.n} pages, ${mb} MB. Once saved, it opens without internet from your phone’s Files or Downloads.`,`${d.n} పేజీలు, ${mb} MB. సేవ్ చేశాక ఫోన్‌లోని Files లేదా Downloads నుండి ఇంటర్నెట్ లేకుండానే తెరవచ్చు.`)}</p></div>`;
+ sheet.hidden=false;sheet.querySelector('.v3x').focus();
+ const s=sheet.querySelector('.npshare');if(s)s.addEventListener('click',()=>navigator.share({files:[d.file],title:d.title}).catch(()=>{}))};
+sheet.addEventListener('click',e=>{if(e.target===sheet||e.target.closest('.v3x'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+btn.addEventListener('click',async()=>{label(true);await new Promise(r=>setTimeout(r,30));try{const d=await make();label();show(d)}catch(e){console.error(e);label(false,T('Could not make the paper. Please try again.','పేపర్ తయారు కాలేదు. మళ్లీ ప్రయత్నించండి.'))}});
+TF.on(()=>{if(!btn.disabled)label()});label();
+}}
+</script>
 <style>.h2icon{border-radius:16px;box-shadow:0 3px 10px rgba(200,16,46,.25)}.abar .ttl{padding-left:36px!important;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9IiNjODEwMmUiLz4KPHJlY3QgeD0iMTgiIHk9IjE4IiB3aWR0aD0iNDc2IiBoZWlnaHQ9IjQ3NiIgcng9Ijk4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMmIwMWUiIHN0cm9rZS13aWR0aD0iNiIgb3BhY2l0eT0iLjU1Ii8+CjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iMTI4IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjE5MiIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSIyNTYiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iMzIwIiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjM4NCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI0NDgiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjEyOCIgY3k9IjY0IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIxMjgiIGN5PSIxMjgiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjEyOCIgY3k9IjE5MiIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMTI4IiBjeT0iMjU2IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIxMjgiIGN5PSIzMjAiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjEyOCIgY3k9IjM4NCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMTI4IiBjeT0iNDQ4IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIxOTIiIGN5PSI2NCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMTkyIiBjeT0iMTI4IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIxOTIiIGN5PSIzODQiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjE5MiIgY3k9IjQ0OCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMjU2IiBjeT0iNjQiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjI1NiIgY3k9IjEyOCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMzg0IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIyNTYiIGN5PSI0NDgiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjY0IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIzMjAiIGN5PSIxMjgiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjM4NCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMzIwIiBjeT0iNDQ4IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIzODQiIGN5PSI2NCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMzg0IiBjeT0iMTI4IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIzODQiIGN5PSIxOTIiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjM4NCIgY3k9IjI1NiIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMzg0IiBjeT0iMzIwIiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIzODQiIGN5PSIzODQiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjM4NCIgY3k9IjQ0OCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iNDQ4IiBjeT0iNjQiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjQ0OCIgY3k9IjEyOCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iNDQ4IiBjeT0iMTkyIiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSI0NDgiIGN5PSIyNTYiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPjxjaXJjbGUgY3g9IjQ0OCIgY3k9IjMyMCIgcj0iNyIgZmlsbD0iI2ZmZjZlOCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iNDQ4IiBjeT0iMzg0IiByPSI3IiBmaWxsPSIjZmZmNmU4IiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSI0NDgiIGN5PSI0NDgiIHI9IjciIGZpbGw9IiNmZmY2ZTgiIG9wYWNpdHk9Ii4zNSIvPgoKPHBhdGggZD0iTTI1Ni4wIDk4LjAgUTI2MS45IDU4LjEgMzc2LjggNTUuNiBRMjk1LjcgNzIuMiAzMTYuNSAxMTAuMCBRMzM3LjIgNzUuNCA0NDQuMyAxMTcuMSBRMzYzLjAgMTAxLjQgMzY3LjcgMTQ0LjMgUTQwMC4xIDEyMC4zIDQ4My4xIDE5OS44IFE0MTQuMCAxNTQuMSA0MDIuMCAxOTUuNSBRNDQxLjEgMTg1LjcgNDg3LjQgMjkxLjAgUTQ0MS4wIDIyMi4zIDQxNC4wIDI1Ni4wIFE0NTMuOSAyNjEuOSA0NTYuNCAzNzYuOCBRNDM5LjggMjk1LjcgNDAyLjAgMzE2LjUgUTQzNi42IDMzNy4yIDM5NC45IDQ0NC4zIFE0MTAuNiAzNjMuMCAzNjcuNyAzNjcuNyBRMzkxLjcgNDAwLjEgMzEyLjIgNDgzLjEgUTM1Ny45IDQxNC4wIDMxNi41IDQwMi4wIFEzMjYuMyA0NDEuMSAyMjEuMCA0ODcuNCBRMjg5LjcgNDQxLjAgMjU2LjAgNDE0LjAgUTI1MC4xIDQ1My45IDEzNS4yIDQ1Ni40IFEyMTYuMyA0MzkuOCAxOTUuNSA0MDIuMCBRMTc0LjggNDM2LjYgNjcuNyAzOTQuOSBRMTQ5LjAgNDEwLjYgMTQ0LjMgMzY3LjcgUTExMS45IDM5MS43IDI4LjkgMzEyLjIgUTk4LjAgMzU3LjkgMTEwLjAgMzE2LjUgUTcwLjkgMzI2LjMgMjQuNiAyMjEuMCBRNzEuMCAyODkuNyA5OC4wIDI1Ni4wIFE1OC4xIDI1MC4xIDU1LjYgMTM1LjIgUTcyLjIgMjE2LjMgMTEwLjAgMTk1LjUgUTc1LjQgMTc0LjggMTE3LjEgNjcuNyBRMTAxLjQgMTQ5LjAgMTQ0LjMgMTQ0LjMgUTEyMC4zIDExMS45IDE5OS44IDI4LjkgUTE1NC4xIDk4LjAgMTk1LjUgMTEwLjAgUTE4NS43IDcwLjkgMjkxLjAgMjQuNiBRMjIyLjMgNzEuMCAyNTYuMCA5OC4wIFoiIGZpbGw9IiNmMmIwMWUiIHN0cm9rZT0iIzhlMWIxZiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMTYyIiBmaWxsPSIjOGUxYjFmIiBzdHJva2U9IiNmMmIwMWUiIHN0cm9rZS13aWR0aD0iMTIiLz4KPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIxNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y5ZDc3ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxnIGZpbGw9IiNmOWQ3N2UiPjxjaXJjbGUgY3g9IjQwNy4wIiBjeT0iMjU2LjAiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjQwMS45IiBjeT0iMjk1LjEiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjM4Ni44IiBjeT0iMzMxLjUiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjM2Mi44IiBjeT0iMzYyLjgiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjMzMS41IiBjeT0iMzg2LjgiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjI5NS4xIiBjeT0iNDAxLjkiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjI1Ni4wIiBjeT0iNDA3LjAiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjIxNi45IiBjeT0iNDAxLjkiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjE4MC41IiBjeT0iMzg2LjgiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjE0OS4yIiBjeT0iMzYyLjgiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjEyNS4yIiBjeT0iMzMxLjUiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjExMC4xIiBjeT0iMjk1LjEiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjEwNS4wIiBjeT0iMjU2LjAiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjExMC4xIiBjeT0iMjE2LjkiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjEyNS4yIiBjeT0iMTgwLjUiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjE0OS4yIiBjeT0iMTQ5LjIiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjE4MC41IiBjeT0iMTI1LjIiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjIxNi45IiBjeT0iMTEwLjEiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjI1Ni4wIiBjeT0iMTA1LjAiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjI5NS4xIiBjeT0iMTEwLjEiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjMzMS41IiBjeT0iMTI1LjIiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjM2Mi44IiBjeT0iMTQ5LjIiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjM4Ni44IiBjeT0iMTgwLjUiIHI9IjQuNSIvPjxjaXJjbGUgY3g9IjQwMS45IiBjeT0iMjE2LjkiIHI9IjQuNSIvPjwvZz4KPGcgc3Ryb2tlPSIjZjJiMDFlIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTMwMi4wIDI1Ni4wIEwzOTAuMCAyNTYuMCIvPjxwYXRoIGQ9Ik0yOTUuOCAyNzkuMCBMMzcyLjAgMzIzLjAiLz48cGF0aCBkPSJNMjc5LjAgMjk1LjggTDMyMy4wIDM3Mi4wIi8+PHBhdGggZD0iTTI1Ni4wIDMwMi4wIEwyNTYuMCAzOTAuMCIvPjxwYXRoIGQ9Ik0yMzMuMCAyOTUuOCBMMTg5LjAgMzcyLjAiLz48cGF0aCBkPSJNMjE2LjIgMjc5LjAgTDE0MC4wIDMyMy4wIi8+PHBhdGggZD0iTTIxMC4wIDI1Ni4wIEwxMjIuMCAyNTYuMCIvPjxwYXRoIGQ9Ik0yMTYuMiAyMzMuMCBMMTQwLjAgMTg5LjAiLz48cGF0aCBkPSJNMjMzLjAgMjE2LjIgTDE4OS4wIDE0MC4wIi8+PHBhdGggZD0iTTI1Ni4wIDIxMC4wIEwyNTYuMCAxMjIuMCIvPjxwYXRoIGQ9Ik0yNzkuMCAyMTYuMiBMMzIzLjAgMTQwLjAiLz48cGF0aCBkPSJNMjk1LjggMjMzLjAgTDM3Mi4wIDE4OS4wIi8+PC9nPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9Ijk2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmOWQ3N2UiIHN0cm9rZS13aWR0aD0iMi41Ii8+CjxnIGZpbGw9IiMyZTZhMzQiIHN0cm9rZT0iIzFkNGEyMiIgc3Ryb2tlLXdpZHRoPSI1Ij48cGF0aCBkPSJNMjU2IDI1NiBDMjkyIDIwNiAyOTIgMTM0IDI1NiA4NCBDMjIwIDEzNCAyMjAgMjA2IDI1NiAyNTZaIiB0cmFuc2Zvcm09InJvdGF0ZSgyMi41IDI1NiAyNTYpIHRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSguMzYpIHRyYW5zbGF0ZSgtMjU2IC0yNTYpIi8+PHBhdGggZD0iTTI1NiAyNTYgQzI5MiAyMDYgMjkyIDEzNCAyNTYgODQgQzIyMCAxMzQgMjIwIDIwNiAyNTYgMjU2WiIgdHJhbnNmb3JtPSJyb3RhdGUoNjcuNSAyNTYgMjU2KSB0cmFuc2xhdGUoMjU2IDI1Nikgc2NhbGUoLjM2KSB0cmFuc2xhdGUoLTI1NiAtMjU2KSIvPjxwYXRoIGQ9Ik0yNTYgMjU2IEMyOTIgMjA2IDI5MiAxMzQgMjU2IDg0IEMyMjAgMTM0IDIyMCAyMDYgMjU2IDI1NloiIHRyYW5zZm9ybT0icm90YXRlKDExMi41IDI1NiAyNTYpIHRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSguMzYpIHRyYW5zbGF0ZSgtMjU2IC0yNTYpIi8+PHBhdGggZD0iTTI1NiAyNTYgQzI5MiAyMDYgMjkyIDEzNCAyNTYgODQgQzIyMCAxMzQgMjIwIDIwNiAyNTYgMjU2WiIgdHJhbnNmb3JtPSJyb3RhdGUoMTU3LjUgMjU2IDI1NikgdHJhbnNsYXRlKDI1NiAyNTYpIHNjYWxlKC4zNikgdHJhbnNsYXRlKC0yNTYgLTI1NikiLz48cGF0aCBkPSJNMjU2IDI1NiBDMjkyIDIwNiAyOTIgMTM0IDI1NiA4NCBDMjIwIDEzNCAyMjAgMjA2IDI1NiAyNTZaIiB0cmFuc2Zvcm09InJvdGF0ZSgyMDIuNSAyNTYgMjU2KSB0cmFuc2xhdGUoMjU2IDI1Nikgc2NhbGUoLjM2KSB0cmFuc2xhdGUoLTI1NiAtMjU2KSIvPjxwYXRoIGQ9Ik0yNTYgMjU2IEMyOTIgMjA2IDI5MiAxMzQgMjU2IDg0IEMyMjAgMTM0IDIyMCAyMDYgMjU2IDI1NloiIHRyYW5zZm9ybT0icm90YXRlKDI0Ny41IDI1NiAyNTYpIHRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSguMzYpIHRyYW5zbGF0ZSgtMjU2IC0yNTYpIi8+PHBhdGggZD0iTTI1NiAyNTYgQzI5MiAyMDYgMjkyIDEzNCAyNTYgODQgQzIyMCAxMzQgMjIwIDIwNiAyNTYgMjU2WiIgdHJhbnNmb3JtPSJyb3RhdGUoMjkyLjUgMjU2IDI1NikgdHJhbnNsYXRlKDI1NiAyNTYpIHNjYWxlKC4zNikgdHJhbnNsYXRlKC0yNTYgLTI1NikiLz48cGF0aCBkPSJNMjU2IDI1NiBDMjkyIDIwNiAyOTIgMTM0IDI1NiA4NCBDMjIwIDEzNCAyMjAgMjA2IDI1NiAyNTZaIiB0cmFuc2Zvcm09InJvdGF0ZSgzMzcuNSAyNTYgMjU2KSB0cmFuc2xhdGUoMjU2IDI1Nikgc2NhbGUoLjM2KSB0cmFuc2xhdGUoLTI1NiAtMjU2KSIvPjwvZz4KPGcgZmlsbD0iI2YyYjAxZSIgc3Ryb2tlPSIjZjlkNzdlIiBzdHJva2Utd2lkdGg9IjYiPjxwYXRoIGQ9Ik0yNTYgMjU2IEMyOTIgMjA2IDI5MiAxMzQgMjU2IDg0IEMyMjAgMTM0IDIyMCAyMDYgMjU2IDI1NloiIHRyYW5zZm9ybT0icm90YXRlKDAgMjU2IDI1NikgdHJhbnNsYXRlKDI1NiAyNTYpIHNjYWxlKC40NikgdHJhbnNsYXRlKC0yNTYgLTI1NikiLz48cGF0aCBkPSJNMjU2IDI1NiBDMjkyIDIwNiAyOTIgMTM0IDI1NiA4NCBDMjIwIDEzNCAyMjAgMjA2IDI1NiAyNTZaIiB0cmFuc2Zvcm09InJvdGF0ZSg0NSAyNTYgMjU2KSB0cmFuc2xhdGUoMjU2IDI1Nikgc2NhbGUoLjQ2KSB0cmFuc2xhdGUoLTI1NiAtMjU2KSIvPjxwYXRoIGQ9Ik0yNTYgMjU2IEMyOTIgMjA2IDI5MiAxMzQgMjU2IDg0IEMyMjAgMTM0IDIyMCAyMDYgMjU2IDI1NloiIHRyYW5zZm9ybT0icm90YXRlKDkwIDI1NiAyNTYpIHRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSguNDYpIHRyYW5zbGF0ZSgtMjU2IC0yNTYpIi8+PHBhdGggZD0iTTI1NiAyNTYgQzI5MiAyMDYgMjkyIDEzNCAyNTYgODQgQzIyMCAxMzQgMjIwIDIwNiAyNTYgMjU2WiIgdHJhbnNmb3JtPSJyb3RhdGUoMTM1IDI1NiAyNTYpIHRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSguNDYpIHRyYW5zbGF0ZSgtMjU2IC0yNTYpIi8+PHBhdGggZD0iTTI1NiAyNTYgQzI5MiAyMDYgMjkyIDEzNCAyNTYgODQgQzIyMCAxMzQgMjIwIDIwNiAyNTYgMjU2WiIgdHJhbnNmb3JtPSJyb3RhdGUoMTgwIDI1NiAyNTYpIHRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSguNDYpIHRyYW5zbGF0ZSgtMjU2IC0yNTYpIi8+PHBhdGggZD0iTTI1NiAyNTYgQzI5MiAyMDYgMjkyIDEzNCAyNTYgODQgQzIyMCAxMzQgMjIwIDIwNiAyNTYgMjU2WiIgdHJhbnNmb3JtPSJyb3RhdGUoMjI1IDI1NiAyNTYpIHRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSguNDYpIHRyYW5zbGF0ZSgtMjU2IC0yNTYpIi8+PHBhdGggZD0iTTI1NiAyNTYgQzI5MiAyMDYgMjkyIDEzNCAyNTYgODQgQzIyMCAxMzQgMjIwIDIwNiAyNTYgMjU2WiIgdHJhbnNmb3JtPSJyb3RhdGUoMjcwIDI1NiAyNTYpIHRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSguNDYpIHRyYW5zbGF0ZSgtMjU2IC0yNTYpIi8+PHBhdGggZD0iTTI1NiAyNTYgQzI5MiAyMDYgMjkyIDEzNCAyNTYgODQgQzIyMCAxMzQgMjIwIDIwNiAyNTYgMjU2WiIgdHJhbnNmb3JtPSJyb3RhdGUoMzE1IDI1NiAyNTYpIHRyYW5zbGF0ZSgyNTYgMjU2KSBzY2FsZSguNDYpIHRyYW5zbGF0ZSgtMjU2IC0yNTYpIi8+PC9nPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjE4IiBmaWxsPSIjOGUxYjFmIiBzdHJva2U9IiNmMmIwMWUiIHN0cm9rZS13aWR0aD0iNiIvPjxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iNiIgZmlsbD0iI2YyYjAxZSIvPgo8L3N2Zz4=) left center/28px 28px no-repeat!important;min-height:30px}</style>
 </body>
 </html>
