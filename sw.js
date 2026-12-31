@@ -1,5 +1,5 @@
-// Offline support for మన తెలుగు యాప్. Version 20261230094244
-const CACHE='mana-telugu-20261230094244';
+// Offline support for మన తెలుగు యాప్. Version 20261231081123
+const CACHE='mana-telugu-20261231081123';
 const CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','icon.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('mana-telugu-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
