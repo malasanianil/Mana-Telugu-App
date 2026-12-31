@@ -1,0 +1,1162 @@
+{
+ "sections": [
+  {
+   "id": "india",
+   "te": "కేంద్ర ప్రభుత్వం",
+   "en": "Government: India",
+   "freq_te": "రోజూ",
+   "freq": "daily",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "ap",
+   "te": "ఆంధ్రప్రదేశ్ ప్రభుత్వం",
+   "en": "Government: Andhra Pradesh",
+   "freq_te": "రోజూ",
+   "freq": "daily",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "tg",
+   "te": "తెలంగాణ ప్రభుత్వం",
+   "en": "Government: Telangana",
+   "freq_te": "రోజూ",
+   "freq": "daily",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "politics",
+   "te": "రాజకీయాలు",
+   "en": "Politics",
+   "freq_te": "రోజూ",
+   "freq": "daily",
+   "updated": "2026-12-31",
+   "note_te": "ఇవి ఆయా పార్టీలు, నాయకులు చెప్పిన మాటలు. ఇవి నిజమని మేము నిర్ధారించలేదు.",
+   "note": "These are claims made by the parties and leaders named. We have not verified them."
+  },
+  {
+   "id": "fact",
+   "te": "నిజ నిర్ధారణ",
+   "en": "Fact check",
+   "freq_te": "కొత్తవి వచ్చినప్పుడు",
+   "freq": "when published",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "ent",
+   "te": "వినోదం",
+   "en": "Entertainment",
+   "freq_te": "వారానికి 2–3 సార్లు",
+   "freq": "2–3 times a week",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "social",
+   "te": "సామాజిక జీవితం",
+   "en": "Social life",
+   "freq_te": "వారానికి 2–3 సార్లు",
+   "freq": "2–3 times a week",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "health",
+   "te": "ఆరోగ్య చిట్కా",
+   "en": "Health tip",
+   "freq_te": "రోజూ",
+   "freq": "daily",
+   "updated": "2026-12-31",
+   "turn": "day",
+   "note_te": "ఇది సాధారణ సమాచారం మాత్రమే, వైద్య సలహా కాదు.",
+   "note": "This is general information, not medical advice."
+  },
+  {
+   "id": "food",
+   "te": "ఆహార చిట్కా",
+   "en": "Food tip",
+   "freq_te": "వారానికోసారి",
+   "freq": "weekly",
+   "updated": "2026-12-31",
+   "turn": "week",
+   "note_te": "ఇది సాధారణ సమాచారం మాత్రమే, వైద్య సలహా కాదు.",
+   "note": "This is general information, not medical advice."
+  },
+  {
+   "id": "money",
+   "te": "ఆర్థిక చిట్కా",
+   "en": "Money tip",
+   "freq_te": "వారానికోసారి",
+   "freq": "weekly",
+   "updated": "2026-12-31",
+   "turn": "week",
+   "note_te": "ఇది సాధారణ సమాచారం. మీ పన్ను విషయాలకు అధికారిక వెబ్‌సైట్ లేదా నిపుణులను సంప్రదించండి.",
+   "note": "This is general information. For your own tax matters, check the official website or ask a professional."
+  },
+  {
+   "id": "weather",
+   "te": "వాతావరణం",
+   "en": "Weather",
+   "freq_te": "రోజూ",
+   "freq": "daily",
+   "updated": "2026-12-31"
+  }
+ ],
+ "items": [
+  {
+   "sec": "india",
+   "id": "in-delim",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "నియోజకవర్గాల పునర్విభజనకు కమిషన్ ఏర్పాటు",
+   "body_te": "లోక్‌సభ, అసెంబ్లీ నియోజకవర్గాల హద్దులను మార్చేందుకు కేంద్రం డీలిమిటేషన్ కమిషన్‌ను ఏర్పాటు చేసింది. సుప్రీంకోర్టు రిటైర్డ్ జడ్జి జస్టిస్ సతీష్ చంద్ర శర్మ దీనికి అధ్యక్షత వహిస్తారు. కమిషన్ పదవీకాలం రెండేళ్లు.",
+   "title": "Commission set up to redraw constituencies",
+   "body": "The Centre has formed a Delimitation Commission to redraw Lok Sabha and Assembly seat boundaries. Retired Supreme Court judge Justice Satish Chandra Sharma will head it. Its term is two years.",
+   "src": [
+    {
+     "name": "News On AIR",
+     "url": "https://newsonair.gov.in/centre-constitutes-delimitation-commission-to-redraw-boundaries-of-lok-sabha-and-state-assembly-constituencies-in-view-of-changes-in-population/"
+    }
+   ],
+   "same": [
+    "t-2026-12-31-06-1"
+   ]
+  },
+  {
+   "sec": "india",
+   "id": "in-ndps",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "మత్తు కలిగించే మందుల ఆన్‌లైన్ అమ్మకం కుదరదు",
+   "body_te": "NDPS చట్టం కిందికి వచ్చే మందులను ఆన్‌లైన్‌లో అమ్మడానికి, ఇంటికి పంపడానికి అనుమతి లేదని కేంద్ర ఆరోగ్య శాఖ తెలిపింది. లైసెన్స్ ఉన్న మందుల షాపుల్లోనే వీటిని అమ్మాలి. తనిఖీలు పెంచాలని రాష్ట్రాలను కోరింది.",
+   "title": "Narcotic medicines cannot be sold online",
+   "body": "The Union Health Ministry says medicines covered by the NDPS law may not be sold or delivered online. Only licensed physical pharmacies may sell them. It has asked states to step up checks.",
+   "src": [
+    {
+     "name": "Press Information Bureau",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357576&reg=3&lang=1"
+    }
+   ],
+   "same": [
+    "t-2026-12-31-06-5"
+   ],
+   "vis": "health"
+  },
+  {
+   "sec": "india",
+   "id": "in-online",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "ఆన్‌లైన్ భద్రతపై జనవరి 31 వరకు సూచనలు పంపవచ్చు",
+   "body_te": "ఆన్‌లైన్ వేధింపులు, సైబర్‌స్టాకింగ్ నుంచి రక్షణ పెంచాలని కేంద్ర మంత్రి అశ్విని వైష్ణవ్ అన్నారు. దీనిపై ఐటీ శాఖ డిసెంబర్ 24న చర్చా పత్రం విడుదల చేసింది. ప్రజలు 2027 జనవరి 31 వరకు onlinesafety@gov.in కు అభిప్రాయాలు పంపవచ్చు.",
+   "title": "Send views on online safety until 31 January",
+   "body": "Union minister Ashwini Vaishnaw called for stronger protection from online harassment and cyberstalking. The IT ministry issued a consultation paper on 24 December. People can send views to onlinesafety@gov.in until 31 January 2027.",
+   "src": [
+    {
+     "name": "Press Information Bureau",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357597&reg=3&lang=1"
+    }
+   ],
+   "vis": "chip"
+  },
+  {
+   "sec": "india",
+   "id": "in-icas",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "సివిల్ అకౌంట్స్ సర్వీస్‌కు 50 ఏళ్లు: ప్రత్యేక స్టాంపు విడుదల",
+   "body_te": "ఇండియన్ సివిల్ అకౌంట్స్ సర్వీస్ 50 ఏళ్లు పూర్తి చేసుకున్న సందర్భంగా ఆర్థిక మంత్రి నిర్మలా సీతారామన్ ఢిల్లీలో \"మై స్టాంప్\" విడుదల చేశారు. 2025-26లో నేరుగా ప్రజల ఖాతాల్లోకి రూ.3.98 లక్షల కోట్లు చేరాయని ప్రకటన తెలిపింది.",
+   "title": "Stamp marks 50 years of the Civil Accounts Service",
+   "body": "Finance minister Nirmala Sitharaman released a \"My Stamp\" in Delhi for 50 years of the Indian Civil Accounts Service. The release says ₹3.98 lakh crore went straight into people’s bank accounts in 2025-26.",
+   "src": [
+    {
+     "name": "Press Information Bureau",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357621&reg=48&lang=1"
+    }
+   ]
+  },
+  {
+   "sec": "india",
+   "id": "in-rao",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "గణాంక శాస్త్రవేత్తలకు జాతీయ అవార్డు: జనవరి 31 వరకు నామినేషన్లు",
+   "body_te": "సి.ఆర్. రావు జాతీయ గణాంక అవార్డు-2027కు జనవరి 1 నుంచి 31 వరకు నామినేషన్లు పంపవచ్చు. 45 ఏళ్ల లోపు భారతీయ గణాంక శాస్త్రవేత్తలు అర్హులు. awards.gov.in ద్వారానే దరఖాస్తు చేయాలి.",
+   "title": "National statistics award: nominations until 31 January",
+   "body": "Nominations for the C. R. Rao National Statistics Award 2027 are open from 1 to 31 January. Indian statisticians under 45 can be nominated, only through awards.gov.in.",
+   "src": [
+    {
+     "name": "Press Information Bureau",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357631&reg=3&lang=1"
+    }
+   ]
+  },
+  {
+   "sec": "ap",
+   "id": "ap-organ",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "ఏపీలో అవయవదానాలు మూడేళ్లలో దాదాపు మూడింతలు",
+   "body_te": "2023లో 41 మంది మరణానంతరం అవయవదానం చేయగా, 2026లో ఆ సంఖ్య 119కి చేరింది. ఈ ఏడాది 370 మార్పిడి ఆపరేషన్లు జరిగాయి. అవయవదానానికి ఒప్పుకున్న కుటుంబాలకు అంత్యక్రియల కోసం ప్రభుత్వం రూ.10,000 ఇస్తోంది.",
+   "title": "Organ donors in AP nearly triple in three years",
+   "body": "Andhra Pradesh had 119 deceased organ donors in 2026, up from 41 in 2023. This year 370 transplants were done. The state gives ₹10,000 towards funeral costs to families who agree to donate.",
+   "src": [
+    {
+     "name": "The South First",
+     "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-records-190-rise-in-deceased-organ-donors-in-four-years-119-donate-organs-in-2026/"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/vijayawada/organ-donations-nearly-triple-in-three-years-in-andhra-pradesh-1157844"
+    }
+   ],
+   "same": [
+    "t-2026-12-31-16-8"
+   ],
+   "vis": "health"
+  },
+  {
+   "sec": "ap",
+   "id": "ap-datacentre",
+   "pub": "2026-12-24",
+   "label": "summary",
+   "title_te": "అనకాపల్లి జిల్లాలో రూ.1.03 లక్షల కోట్ల డేటా సెంటర్లకు ఆమోదం",
+   "body_te": "అనకాపల్లి జిల్లాలో రెండు డేటా సెంటర్ క్యాంపస్‌లకు రాష్ట్ర కేబినెట్ డిసెంబర్ 24న ఆమోదం తెలిపింది. ఎయిర్‌ట్రంక్ అనుబంధ సంస్థలు 550 ఎకరాల్లో వీటిని నిర్మిస్తాయి. నేరుగా 3,120 ఉద్యోగాలు వస్తాయని అంచనా.",
+   "title": "₹1.03 lakh crore data centres cleared for Anakapalli",
+   "body": "The state Cabinet on 24 December approved two data centre campuses in Anakapalli district. AirTrunk subsidiaries will build them on 550 acres. They are expected to create 3,120 direct jobs.",
+   "src": [
+    {
+     "name": "The South First",
+     "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471"
+    }
+   ],
+   "vis": "chip"
+  },
+  {
+   "sec": "ap",
+   "id": "ap-chintalapudi",
+   "pub": "2026-12-24",
+   "label": "summary",
+   "title_te": "చింతలపూడి ఎత్తిపోతల అంచనా రూ.8,051.88 కోట్లకు పెంపు",
+   "body_te": "చింతలపూడి ఎత్తిపోతల పథకం సవరించిన అంచనాకు కేబినెట్ ఆమోదం తెలిపింది. ఇది గతంలో రూ.5,728.82 కోట్లు ఉండేది. APSIDC ఎత్తిపోతల పథకాలకు మరో రూ.5,052 కోట్లు ఆమోదించింది.",
+   "title": "Chintalapudi lift irrigation cost revised to ₹8,051.88 crore",
+   "body": "The Cabinet approved a new estimate for the Chintalapudi lift irrigation scheme, up from ₹5,728.82 crore. It also cleared ₹5,052 crore for APSIDC lift irrigation schemes.",
+   "src": [
+    {
+     "name": "The South First",
+     "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471"
+    }
+   ],
+   "vis": "water"
+  },
+  {
+   "sec": "ap",
+   "id": "ap-ai",
+   "pub": "2026-12-24",
+   "label": "summary",
+   "title_te": "ఏఐ నైపుణ్యాల విధానానికి ఏపీ కేబినెట్ ఆమోదం",
+   "body_te": "విద్య, నైపుణ్య శిక్షణలో కృత్రిమ మేధ (AI) వినియోగంపై కొత్త రాష్ట్ర విధానాన్ని కేబినెట్ ఆమోదించింది. దీని ద్వారా 50 లక్షల మందికి చేరువ కావాలన్నది లక్ష్యం.",
+   "title": "AP Cabinet clears an AI skills policy",
+   "body": "The Cabinet approved a new state policy on using artificial intelligence in education and skills training. It aims to reach 50 lakh people.",
+   "src": [
+    {
+     "name": "The South First",
+     "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471"
+    }
+   ],
+   "vis": "chip"
+  },
+  {
+   "sec": "tg",
+   "id": "tg-ips",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "తెలంగాణలో 17 మంది ఐపీఎస్ అధికారులకు పదోన్నతి",
+   "body_te": "తెలంగాణ ప్రభుత్వం 17 మంది ఐపీఎస్ అధికారులకు పదోన్నతి ఇస్తూ బుధవారం ఉత్తర్వులు ఇచ్చింది. 2009 బ్యాచ్‌కు చెందిన ఐదుగురు ఐజీలుగా, 2013 బ్యాచ్‌కు చెందిన 12 మంది డీఐజీలుగా నియమితులయ్యారు. ఇది 2027 జనవరి 1 నుంచి అమల్లోకి వస్తుంది.",
+   "title": "17 IPS officers promoted in Telangana",
+   "body": "The Telangana government issued orders on Wednesday promoting 17 IPS officers. Five from the 2009 batch become Inspectors General and 12 from the 2013 batch become Deputy Inspectors General, from 1 January 2027.",
+   "src": [
+    {
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-promotes-17-ips-officers-to-igp-dig-ranks-checklist-2018693"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-promotes-17-ips-officers-ahead-of-new-year-1157702"
+    }
+   ],
+   "vis": "police"
+  },
+  {
+   "sec": "tg",
+   "id": "tg-ev",
+   "pub": "2026-12-29",
+   "label": "summary",
+   "title_te": "ఎలక్ట్రిక్ వాహనాలకు పన్ను మినహాయింపు 2027 చివరి వరకు",
+   "body_te": "ఎలక్ట్రిక్ వాహనాలకు రోడ్డు పన్ను, రిజిస్ట్రేషన్ ఫీజు 100% మినహాయింపును తెలంగాణ 2027 డిసెంబర్ 31 వరకు పొడిగించింది. నవంబర్ 30 నాటికి 2,33,675 వాహనాలకు ఈ ప్రయోజనం అందింది. ఈ నిర్ణయాన్ని అసెంబ్లీలో ప్రకటించారు.",
+   "title": "EV tax exemption extended to the end of 2027",
+   "body": "Telangana has extended its full road tax and registration fee waiver for electric vehicles to 31 December 2027. It had helped 2,33,675 vehicles by 30 November. The decision was announced in the Assembly.",
+   "src": [
+    {
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-extends-ev-tax-exemption-for-one-more-year-2018561"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-extends-100-road-tax-exemption-for-evs-till-dec-2027-1157458"
+    }
+   ],
+   "same": [
+    "t-2026-12-30-16-1"
+   ],
+   "vis": "road"
+  },
+  {
+   "sec": "tg",
+   "id": "tg-drought",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "కరువు ఎదుర్కోవడానికి రూ.30,000 కోట్ల ప్యాకేజీ ప్రతిపాదన",
+   "body_te": "ఎల్ నినో ప్రభావాన్ని ఎదుర్కోవడానికి సీఎం రేవంత్ రెడ్డి అసెంబ్లీలో రూ.30,000 కోట్ల ప్యాకేజీ ప్రతిపాదించారు. ఫిబ్రవరి 8న 71 లక్షల మంది రైతులకు రూ.9,000 కోట్ల రైతు భరోసా జమ చేస్తామని చెప్పారు. దీనిపై BRS విమర్శ రాజకీయాల విభాగంలో ఉంది.",
+   "title": "₹30,000 crore package proposed to fight drought",
+   "body": "Chief Minister Revanth Reddy proposed a ₹30,000 crore package in the Assembly to deal with El Niño. He said ₹9,000 crore of Rythu Bharosa money will reach 71 lakh farmers on 8 February. BRS criticism is in the Politics section.",
+   "src": [
+    {
+     "name": "AP7AM",
+     "url": "https://www.ap7am.com/en/142562/telangana-cm-proposes-rs-30000-crore-package-to-tackle-el-nino"
+    },
+    {
+     "name": "Metro India",
+     "url": "https://www.metroindia.net/news/articlenews/rythu-bharosa-funds-on-february-48511"
+    }
+   ],
+   "vis": "water"
+  },
+  {
+   "sec": "tg",
+   "id": "tg-scst",
+   "pub": "2026-12-29",
+   "label": "summary",
+   "title_te": "ఎస్సీ, ఎస్టీలకు వేర్వేరు కమిషన్లు: బిల్లులకు ఆమోదం",
+   "body_te": "ఎస్సీ, ఎస్టీలకు వేర్వేరు కమిషన్లు ఏర్పాటు చేసే రెండు బిల్లులను తెలంగాణ అసెంబ్లీ డిసెంబర్ 29న ఆమోదించింది. ఇప్పటిదాకా రెండింటికీ ఒకే కమిషన్ ఉంది.",
+   "title": "Separate SC and ST commissions: bills passed",
+   "body": "The Telangana Assembly passed two bills on 29 December to set up separate commissions for Scheduled Castes and Scheduled Tribes. Until now one commission covered both.",
+   "src": [
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/telangana-assembly-passes-bills-to-establish-separate-sc-st-commissions"
+    },
+    {
+     "name": "The Morning Voice",
+     "url": "https://tmv.in/article/telangana-assembly-passes-bhu-bharati-sc-st-bills-land-re-survey-targets-january-31-deadline"
+    }
+   ]
+  },
+  {
+   "sec": "politics",
+   "id": "po-delim",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "డీలిమిటేషన్‌పై తెలంగాణ అసెంబ్లీ తీర్మానం: ఎవరేమన్నారు",
+   "body_te": "డీలిమిటేషన్‌ను వ్యతిరేకించే తీర్మానాన్ని తెలంగాణ అసెంబ్లీ డిసెంబర్ 30న మూజువాణి ఓటుతో ఆమోదించింది. కేంద్ర చట్టానికి రాష్ట్రపతి ఆమోదం అప్పటికే లభించింది.",
+   "title": "Telangana Assembly resolution on delimitation: who said what",
+   "body": "The Telangana Assembly passed a resolution against delimitation by voice vote on 30 December. The central law had already received the President’s assent.",
+   "src": [
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/telangana-assembly-adopts-anti-delimitation-resolution-amid-opposition-protests"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-assembly-rejects-delimitation-bill-1157699"
+    },
+    {
+     "name": "Telangana Today (BJP)",
+     "url": "https://telanganatoday.com/telangana-bjp-chief-slams-revanth-reddy-over-delimitation-resolution"
+    }
+   ],
+   "views": [
+    {
+     "who_te": "కాంగ్రెస్ ప్రభుత్వం",
+     "who": "Congress government",
+     "te": "సీట్లు 50% పెంచితే ఉత్తర, దక్షిణ రాష్ట్రాల మధ్య తేడా పెరుగుతుందని సీఎం రేవంత్ రెడ్డి అన్నారు.",
+     "en": "Chief Minister Revanth Reddy said raising seats by 50% would widen the gap between north and south."
+    },
+    {
+     "who_te": "BRS",
+     "who": "BRS",
+     "te": "ఇది ఏకగ్రీవం కాదని, చట్టం వచ్చాక తీర్మానం వల్ల ఫలితం లేదని కేటీఆర్ అన్నారు.",
+     "en": "K.T. Rama Rao said it was not unanimous and was pointless once the law was in place."
+    },
+    {
+     "who_te": "BJP",
+     "who": "BJP",
+     "te": "ఈ విధానంతో తెలంగాణ సీట్లు 50% పెరుగుతాయని డిసెంబర్ 29న రాష్ట్ర అధ్యక్షుడు రామచందర్ రావు అన్నారు.",
+     "en": "State president N. Ramchander Rao said on 29 December that the formula would raise Telangana’s seats by 50%."
+    }
+   ],
+   "same": [
+    "t-2026-12-30-16-4"
+   ],
+   "vis": "ballot"
+  },
+  {
+   "sec": "politics",
+   "id": "po-bauxite",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "బాక్సైట్ తవ్వకాలపై వైఎస్సార్సీపీ ఆరోపణ, ప్రభుత్వ సమాధానం",
+   "body_te": "ఏజెన్సీ ప్రాంతాల్లో బాక్సైట్ తవ్వకాలపై వైఎస్సార్సీపీ, ఏపీ కూటమి ప్రభుత్వం పరస్పరం విభేదించాయి. రెండు వైపుల మాటలూ కింద ఉన్నాయి.",
+   "title": "Bauxite mining: YSRCP’s charge and the government’s reply",
+   "body": "YSRCP and the Andhra Pradesh coalition government disagree over bauxite mining in the Agency areas. Both sides are given below.",
+   "src": [
+    {
+     "name": "YSR Congress Party",
+     "url": "https://www.ysrcongress.com/special-news/andhra-pradesh-bauxite-mining-107299"
+    },
+    {
+     "name": "The Hans India (YSRCP)",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/jagan-warns-naidu-over-bauxite-mining-1157838"
+    },
+    {
+     "name": "The Hans India (minister)",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/no-bauxite-nods-jagan-is-lying-says-agriculture-minister-k-atchannaidu-1157840"
+    }
+   ],
+   "views": [
+    {
+     "who_te": "వైఎస్సార్సీపీ",
+     "who": "YSRCP",
+     "te": "2019లో రద్దు చేసిన లీజులను మళ్లీ పరిశీలిస్తామని ప్రభుత్వం కోర్టులో చెప్పిందని జగన్ ఆరోపించారు.",
+     "en": "Y.S. Jagan Mohan Reddy alleged the government told a court it would look again at leases cancelled in 2019."
+    },
+    {
+     "who_te": "ఏపీ ప్రభుత్వం",
+     "who": "AP government",
+     "te": "బాక్సైట్ తవ్వకాలకు ఎవరికీ అనుమతి ఇవ్వలేదని, ఆరోపణలు నిరాధారమని మంత్రి అచ్చెన్నాయుడు అన్నారు.",
+     "en": "Minister K. Atchannaidu said no one has been given permission to mine bauxite and called the charge baseless."
+    }
+   ]
+  },
+  {
+   "sec": "politics",
+   "id": "po-yuva",
+   "pub": "2026-12-29",
+   "label": "summary",
+   "title_te": "రాజీవ్ యువ వికాసం రుణాలపై అసెంబ్లీలో చర్చ",
+   "body_te": "రాజీవ్ యువ వికాసం పథకం ఆలస్యంపై డిసెంబర్ 29న తెలంగాణ అసెంబ్లీలో BRS, ప్రభుత్వం మధ్య వాదన జరిగింది.",
+   "title": "Assembly debate over Rajiv Yuva Vikasam loans",
+   "body": "BRS and the government argued in the Telangana Assembly on 29 December over delays in the Rajiv Yuva Vikasam scheme.",
+   "src": [
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/harish-rao-questions-delay-in-rajiv-yuva-vikasam-scheme-implementation"
+    },
+    {
+     "name": "ఆంధ్రజ్యోతి",
+     "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/rajiv-yuva-vikasam-scheme-loan-distribution-beneficiary-selection-telangana-suri-1590402.html"
+    }
+   ],
+   "views": [
+    {
+     "who_te": "BRS",
+     "who": "BRS",
+     "te": "16 లక్షల మందికి పైగా దరఖాస్తు చేసినా ఎవరికీ రుణం అందలేదని, తేదీ చెప్పాలని హరీశ్ రావు అన్నారు.",
+     "en": "T. Harish Rao said over 16 lakh people applied but no one has received a loan, and asked for a date."
+    },
+    {
+     "who_te": "తెలంగాణ ప్రభుత్వం",
+     "who": "Telangana government",
+     "te": "పథకాన్ని దశలవారీగా అమలు చేస్తామని మంత్రి అడ్లూరి లక్ష్మణ్ కుమార్ అన్నారు.",
+     "en": "Minister Adluri Laxman Kumar said the scheme will be carried out in phases."
+    }
+   ]
+  },
+  {
+   "sec": "politics",
+   "id": "po-rayachoti",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "రాయచోటి జిల్లా కేంద్రం హోదా కోసం వైఎస్సార్సీపీ ర్యాలీ",
+   "body_te": "రాయచోటికి జిల్లా కేంద్రం హోదా తిరిగి ఇవ్వాలని కోరుతూ డిసెంబర్ 31న శాంతియుత ర్యాలీ చేశామని వైఎస్సార్సీపీ తెలిపింది.",
+   "title": "YSRCP rally over Rayachoti’s district headquarters status",
+   "body": "YSRCP said it held a peaceful rally on 31 December asking for Rayachoti to be made a district headquarters again.",
+   "src": [
+    {
+     "name": "YSR Congress Party",
+     "url": "https://www.ysrcongress.com/top-stories/peaceful-protest-rally-restore-107301"
+    }
+   ],
+   "views": [
+    {
+     "who_te": "వైఎస్సార్సీపీ",
+     "who": "YSRCP",
+     "te": "సుమారు ఏడాది క్రితం హోదా పోయిందని, సమస్య ఇంకా తీరలేదని పార్టీ అంటోంది.",
+     "en": "The party says the status was lost about a year ago and the matter is still not settled."
+    },
+    {
+     "who_te": "ఏపీ ప్రభుత్వం",
+     "who": "AP government",
+     "te": "ఈ ర్యాలీపై ప్రభుత్వ స్పందన మాకు కనిపించలేదు.",
+     "en": "We found no government response to this rally."
+    }
+   ]
+  },
+  {
+   "sec": "politics",
+   "id": "po-drought",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "రూ.30,000 కోట్ల కరువు ప్యాకేజీపై ప్రభుత్వం, BRS",
+   "body_te": "ఎల్ నినో ప్రభావంపై తెలంగాణ ప్రభుత్వం ప్రతిపాదించిన ప్యాకేజీపై డిసెంబర్ 30న భిన్నాభిప్రాయాలు వచ్చాయి.",
+   "title": "₹30,000 crore drought package: government and BRS",
+   "body": "The Telangana government’s proposed El Niño package drew different views on 30 December.",
+   "src": [
+    {
+     "name": "AP7AM",
+     "url": "https://www.ap7am.com/en/142562/telangana-cm-proposes-rs-30000-crore-package-to-tackle-el-nino"
+    },
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/drought-package-offers-only-empty-assurances-says-harish-rao"
+    }
+   ],
+   "views": [
+    {
+     "who_te": "తెలంగాణ ప్రభుత్వం",
+     "who": "Telangana government",
+     "te": "వచ్చే ఐదు నెలల్లో వ్యవసాయం, ఉపాధి వంటి వాటికి ఈ డబ్బు ఖర్చు చేస్తామని సీఎం రేవంత్ రెడ్డి అన్నారు.",
+     "en": "Chief Minister Revanth Reddy said the money will go to farming, jobs and other needs over the next five months."
+    },
+    {
+     "who_te": "BRS",
+     "who": "BRS",
+     "te": "ఇందులో కొత్త నిధులు సుమారు రూ.1,000 కోట్లేనని, మిగతావి పాత పథకాలేనని హరీశ్ రావు అన్నారు.",
+     "en": "T. Harish Rao said only about ₹1,000 crore is new money and the rest is existing schemes."
+    }
+   ]
+  },
+  {
+   "sec": "fact",
+   "id": "fc-2500",
+   "pub": "2026-12-28",
+   "label": "summary",
+   "title_te": "ప్రధాని రూ.2,500 న్యూ ఇయర్ కానుక: ఇది అబద్ధం",
+   "body_te": "ప్రతి పౌరుడికి ప్రధాని రూ.2,500 ఇస్తున్నారంటూ వాట్సాప్‌లో ఒక సందేశం తిరుగుతోంది. ఇది నకిలీ అని, అలాంటి ప్రకటన ఏదీ లేదని PIB ఫ్యాక్ట్ చెక్ తెలిపింది. అందులోని లింక్ నొక్కవద్దు, బ్యాంకు వివరాలు ఇవ్వవద్దు.",
+   "title": "₹2,500 New Year gift from the PM: false",
+   "body": "A WhatsApp message says the Prime Minister is giving ₹2,500 to every citizen. PIB Fact Check says it is fake and no such announcement was made. Do not tap the link or share bank details.",
+   "src": [
+    {
+     "name": "Digital Terminal",
+     "url": "https://digitalterminal.in/government/pib-warns-of-whatsapp-scam-falsely-promising-2500-new-year-gift-from-pm-modi"
+    },
+    {
+     "name": "Organiser",
+     "url": "https://organiser.org/2026/12/30/435319/bharat/fact-check-no-pm-modi-has-not-announced-rs-2500-as-new-year-cash-gift-pib-warns-of-whatsapp-fraud/"
+    }
+   ]
+  },
+  {
+   "sec": "fact",
+   "id": "fc-challan",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "నకిలీ ఈ-చలాన్ SMSలతో జాగ్రత్త",
+   "body_te": "ట్రాఫిక్ చలాన్ కట్టాలంటూ నకిలీ లింకులతో SMSలు వస్తున్నాయని కేంద్ర రవాణా శాఖ హెచ్చరించింది. చలాన్‌ను అధికారిక ఈ-చలాన్ పోర్టల్‌లోనే చూసుకోవాలి. మోసపోతే 1930కి ఫోన్ చేయండి.",
+   "title": "Beware of fake e-challan messages",
+   "body": "The road transport ministry warns of SMS messages with fake links asking people to pay a traffic challan. Check challans only on the official e-challan portal. If you are cheated, call 1930.",
+   "src": [
+    {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/the-central-government-has-warned-citizens-against-fake-e-challan-sms-messages-and-fraudulent-payment-links/"
+    }
+   ]
+  },
+  {
+   "sec": "fact",
+   "id": "fc-notes",
+   "pub": "2026-12-11",
+   "label": "summary",
+   "title_te": "కొత్త కరెన్సీ నోట్ల వీడియో నిజం కాదు",
+   "body_te": "భగత్ సింగ్, నేతాజీ చిత్రాలతో కొత్త నోట్లు వస్తున్నాయంటూ ఒక వీడియో తిరిగింది. నోట్ల డిజైన్‌లో ఎలాంటి మార్పూ ప్రకటించలేదని PIB ఫ్యాక్ట్ చెక్, RBI తెలిపాయి.",
+   "title": "Video of new currency notes is not true",
+   "body": "A video claimed new notes were coming with pictures of Bhagat Singh and Netaji. PIB Fact Check and the RBI said no change to note designs has been announced.",
+   "src": [
+    {
+     "name": "IBTimes India",
+     "url": "https://www.ibtimes.co.in/pib-fact-check-warns-against-fake-claims-new-currency-notes-says-no-rbi-announcement-909061"
+    }
+   ]
+  },
+  {
+   "sec": "fact",
+   "id": "fc-2pc",
+   "pub": "2026-12-01",
+   "label": "summary",
+   "title_te": "ఆన్‌లైన్ చెల్లింపులపై 2% ఛార్జీ: ఇది అబద్ధం",
+   "body_te": "డిసెంబర్ 1 నుంచి అన్ని డిజిటల్ చెల్లింపులపై 2% రుసుము ఉంటుందని ఒక సందేశం వైరల్ అయింది. ప్రభుత్వం అలాంటి ఆదేశమేదీ ఇవ్వలేదని PIB ఫ్యాక్ట్ చెక్ తెలిపింది.",
+   "title": "2% charge on online payments: false",
+   "body": "A viral message said every digital payment would carry a 2% fee from 1 December. PIB Fact Check says the government has issued no such order.",
+   "src": [
+    {
+     "name": "Bharat Express",
+     "url": "https://english.bharatexpress.com/fact-check/pib-fact-check-debunks-claim-of-2-charge-on-all-online-transactions-312610"
+    }
+   ]
+  },
+  {
+   "sec": "fact",
+   "id": "fc-aadhaar",
+   "pub": "2026-08-14",
+   "label": "summary",
+   "title_te": "ఆధార్‌తో 2% వడ్డీ రుణం: ఇది అబద్ధం",
+   "body_te": "ఆధార్ కార్డు ఉంటే \"ప్రధానమంత్రి యోజన\" కింద 2% వడ్డీకి రుణం ఇస్తారని ఒక సందేశం తిరిగింది. అలాంటి పథకమేదీ లేదని PIB ఫ్యాక్ట్ చెక్ తెలిపింది. వ్యక్తిగత వివరాలు ఇవ్వవద్దు.",
+   "title": "2% loan on an Aadhaar card: false",
+   "body": "A message claimed Aadhaar holders could get a loan at 2% interest under a \"Pradhan Mantri Yojana\". PIB Fact Check says there is no such scheme. Do not share personal details.",
+   "src": [
+    {
+     "name": "Outlook Money",
+     "url": "https://www.outlookmoney.com/news/aadhaar-card-loan-at-2-per-cent-interest-under-pm-scheme-is-fake-pib-fact-check-warns"
+    }
+   ]
+  },
+  {
+   "sec": "ent",
+   "id": "en-mysaa",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "రష్మిక \"మైసా\" జనవరి 1న విడుదల",
+   "body_te": "రష్మిక మందన్న నటించిన \"మైసా\" 2027 జనవరి 1న థియేటర్లలోకి వస్తోంది. సెన్సార్ బోర్డు దీనికి U/A సర్టిఫికెట్ ఇచ్చింది. సినిమా నిడివి 2 గంటల 29 నిమిషాలు.",
+   "title": "Rashmika’s Mysaa opens on 1 January",
+   "body": "Mysaa, starring Rashmika Mandanna, reaches cinemas on 1 January 2027. The censor board gave it a U/A certificate. It runs for 2 hours 29 minutes.",
+   "src": [
+    {
+     "name": "123telugu",
+     "url": "https://www.123telugu.com/mnews/rashmikas-mysaa-wraps-up-censor-decent-runtime-locked-prp.html"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/cinema/tollywood/rashmika-mandannas-mysaa-censor-report-is-out-1157635"
+    }
+   ],
+   "same": [
+    "t-2026-12-28-06-10"
+   ]
+  },
+  {
+   "sec": "ent",
+   "id": "en-nandi",
+   "pub": "2026-12-15",
+   "label": "summary",
+   "title_te": "2017 నుంచి 2025 నంది అవార్డులు జనవరిలో తిరుపతిలో",
+   "body_te": "2017 నుంచి 2025 వరకు నంది అవార్డులను 2027 జనవరిలో తిరుపతిలో అందజేస్తారు. ఇకపై ఏటా అవార్డులు ఇస్తామని ఏపీ మంత్రి కందుల దుర్గేష్ చెప్పారు.",
+   "title": "Nandi Awards for 2017 to 2025 in Tirupati in January",
+   "body": "Nandi Awards for 2017 to 2025 will be presented in Tirupati in January 2027. Andhra Pradesh minister Kandula Durgesh said the awards will now be given every year.",
+   "src": [
+    {
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nandi-awards-to-be-presented-annually-next-event-in-tirupati-in-january-2014254"
+    },
+    {
+     "name": "Hello Vizag",
+     "url": "https://news.hellovizag.in/andhra-pradesh-to-organise-tourism-festivals-across-the-state-from-january-2027"
+    }
+   ]
+  },
+  {
+   "sec": "ent",
+   "id": "en-rukmini",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "\"అలియాస్ రుక్మిణి\" డిసెంబర్ 31 నుంచి నెట్‌ఫ్లిక్స్‌లో",
+   "body_te": "నితిన్ నటించిన తెలుగు సినిమా \"అలియాస్ రుక్మిణి\" 2026 డిసెంబర్ 31 నుంచి నెట్‌ఫ్లిక్స్‌లో అందుబాటులో ఉంటుంది.",
+   "title": "Alias Rukmini on Netflix from 31 December",
+   "body": "The Telugu film Alias Rukmini, starring Nithiin, streams on Netflix from 31 December 2026.",
+   "src": [
+    {
+     "name": "Esquire India",
+     "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-tamil-telugu-ott-releases-this-week-december-28-jan-3-zee5-netflix-jiohotstar-host-5-shows-and-films"
+    },
+    {
+     "name": "Pinkvilla",
+     "url": "https://www.pinkvilla.com/entertainment/south/alias-rukmini-ott-release-when-and-where-to-watch-nithiins-romantic-comedy-presented-by-nani-online-1407153"
+    }
+   ],
+   "same": [
+    "t-2026-12-28-06-9"
+   ],
+   "vis": "ott"
+  },
+  {
+   "sec": "social",
+   "id": "so-numaish",
+   "pub": "2026-12-28",
+   "label": "summary",
+   "title_te": "హైదరాబాద్ నుమాయిష్ జనవరి 1 నుంచి",
+   "body_te": "86వ నుమాయిష్ హైదరాబాద్ నాంపల్లి ఎగ్జిబిషన్ గ్రౌండ్స్‌లో 2027 జనవరి 1 నుంచి ఫిబ్రవరి 15 వరకు జరుగుతుంది. సమయం సాయంత్రం 4 నుంచి రాత్రి 10:30 వరకు, వారాంతాలు, సెలవుల్లో 11 వరకు. సమయాలు మారవచ్చు.",
+   "title": "Hyderabad’s Numaish starts on 1 January",
+   "body": "The 86th Numaish runs from 1 January to 15 February 2027 at the Exhibition Grounds in Nampally. It is open from 4 pm to 10:30 pm, and to 11 pm on weekends and holidays. Timings may change.",
+   "src": [
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/numaish-to-open-on-january-1"
+    },
+    {
+     "name": "Siasat",
+     "url": "https://www.siasat.com/exhibition-grounds-gear-up-for-numaish-2027-in-hyderabad-3606607/"
+    }
+   ]
+  },
+  {
+   "sec": "social",
+   "id": "so-tirudui",
+   "pub": "2026-12-25",
+   "label": "summary",
+   "title_te": "తిరుడుయ్ పెడ్: సోరా తెగ వెదురు వాయిద్యం",
+   "body_te": "దక్షిణ ఒడిశాలోని సోరా ఆదివాసులు \"తిరుడుయ్ పెడ్\" అనే చిన్న వెదురు వాయిద్యాన్ని వాయిస్తారు. సంగీతానికే కాక, రైతులను పొలానికి పిలవడానికీ దీన్ని వాడతారు. వెదురు ముక్కలను కలపడానికి సాల్ ఆకులు ఉపయోగిస్తారు.",
+   "title": "Tirudui ped: a bamboo instrument of the Sora people",
+   "body": "The Sora, an Indigenous people of southern Odisha, play a small bamboo wind instrument called the Tirudui ped. It is used for music and also to call farmers to the fields. Sal leaves help join the bamboo pieces.",
+   "src": [
+    {
+     "name": "Global Voices",
+     "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/"
+    }
+   ],
+   "credit": "రచయిత / Author: Abhishek Kumar Dash, Global Voices. సంక్షిప్తం చేసి తెలుగులో రాశాం / Shortened and written in Telugu.",
+   "lic": {
+    "name": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/"
+   }
+  },
+  {
+   "sec": "social",
+   "id": "so-flamingo",
+   "pub": "2026-12-29",
+   "label": "summary",
+   "title_te": "ఫ్లెమింగో పండుగ జనవరి 9, 10 తేదీల్లో",
+   "body_te": "తిరుపతి జిల్లాలో ఫ్లెమింగో పండుగ 2027 జనవరి 9, 10 తేదీల్లో జరుగుతుంది. నేలపట్టు పక్షుల కేంద్రం, పులికాట్ సరస్సు, సూళ్లూరుపేటతో పాటు మొత్తం ఐదు చోట్ల కార్యక్రమాలు ఉంటాయి.",
+   "title": "Flamingo Festival on 9 and 10 January",
+   "body": "The Flamingo Festival in Tirupati district is on 9 and 10 January 2027. Events are at five places, including the Nelapattu bird sanctuary, Pulicat Lake and Sullurpeta.",
+   "src": [
+    {
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/flamingo-festival-to-showcase-pulicats-ecological-wealth-tourism-potential-2018450"
+    },
+    {
+     "name": "Hello Vizag",
+     "url": "https://news.hellovizag.in/andhra-pradesh-to-organise-tourism-festivals-across-the-state-from-january-2027"
+    }
+   ],
+   "vis": "plane"
+  },
+  {
+   "sec": "health",
+   "id": "h-hands",
+   "pub": "2024-04-17",
+   "label": "summary",
+   "title_te": "సబ్బుతో 20 సెకన్లు చేతులు కడుక్కోండి",
+   "body_te": "శుభ్రమైన నీటితో తడిపి, సబ్బు రాసి, సుమారు 20 సెకన్లు రుద్ది కడగండి. తర్వాత బాగా ఆరబెట్టండి. ఇది విరేచనాల జబ్బుల్లో సుమారు 30% నివారించగలదు.",
+   "title": "Wash your hands with soap for 20 seconds",
+   "body": "Wet your hands with clean water, add soap, scrub for about 20 seconds and rinse. Dry them well. This can prevent about 30% of diarrhoea-related illness.",
+   "src": [
+    {
+     "name": "CDC",
+     "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats/"
+    }
+   ],
+   "credit": "Source: CDC. CDC ఈ యాప్‌ను సమర్థించడం లేదు / CDC does not endorse this app."
+  },
+  {
+   "sec": "health",
+   "id": "h-bp",
+   "pub": "2026-10-13",
+   "label": "summary",
+   "title_te": "బీపీకి లక్షణాలు కనిపించవు, కొలిపించుకోండి",
+   "body_te": "చాలామందికి అధిక రక్తపోటు ఉన్నా ఏ లక్షణమూ ఉండదు. కొలిస్తేనే తెలుస్తుంది. రోజుకు సుమారు 30 నిమిషాలు, వారానికి 5 రోజులు వ్యాయామం చేయడం, ఉప్పు తగ్గించడం మేలు.",
+   "title": "High blood pressure has no signs, so get it checked",
+   "body": "Most people with high blood pressure feel nothing. Measuring it is the only way to know. Being active for about 30 minutes, 5 days a week, and eating less salt both help.",
+   "src": [
+    {
+     "name": "CDC",
+     "url": "https://www.cdc.gov/high-blood-pressure/about/index.html"
+    }
+   ],
+   "credit": "Source: CDC. CDC ఈ యాప్‌ను సమర్థించడం లేదు / CDC does not endorse this app."
+  },
+  {
+   "sec": "health",
+   "id": "h-dengue",
+   "pub": "2026-08-31",
+   "label": "summary",
+   "title_te": "డెంగ్యూ దోమ పగలూ కుడుతుంది",
+   "body_te": "డెంగ్యూను వ్యాపింపజేసే ఏడిస్ దోమ పగలు, రాత్రి కూడా కుడుతుంది. పొడవు చేతుల దుస్తులు వేసుకోండి, దోమల మందు రాసుకోండి, ఇంట్లో, చుట్టుపక్కల దోమలు లేకుండా చూసుకోండి.",
+   "title": "Dengue mosquitoes bite in the day too",
+   "body": "The Aedes mosquito that spreads dengue bites by day and by night. Wear long sleeves, use a repellent, and keep mosquitoes out of and away from your home.",
+   "src": [
+    {
+     "name": "CDC",
+     "url": "https://www.cdc.gov/dengue/prevention/"
+    }
+   ],
+   "credit": "Source: CDC. CDC ఈ యాప్‌ను సమర్థించడం లేదు / CDC does not endorse this app."
+  },
+  {
+   "sec": "health",
+   "id": "h-sugar",
+   "pub": "2024-05-15",
+   "label": "summary",
+   "title_te": "షుగర్ రాకముందే జాగ్రత్త పడవచ్చు",
+   "body_te": "ప్రీడయాబెటిస్‌కు తరచుగా లక్షణాలు ఉండవు. కొంచెం బరువు తగ్గడం, మంచి ఆహారం, ఎక్కువగా కదలడం ద్వారా దాన్ని వెనక్కి మళ్లించవచ్చు. రక్త పరీక్ష గురించి డాక్టర్‌ను అడగండి.",
+   "title": "You can act before diabetes starts",
+   "body": "Prediabetes often has no symptoms. Losing a little weight, eating better and moving more can reverse it. Ask your doctor about a blood test.",
+   "src": [
+    {
+     "name": "CDC",
+     "url": "https://www.cdc.gov/diabetes/prevention-type-2/index.html"
+    }
+   ],
+   "credit": "Source: CDC. CDC ఈ యాప్‌ను సమర్థించడం లేదు / CDC does not endorse this app."
+  },
+  {
+   "sec": "health",
+   "id": "h-flu",
+   "pub": "2024-08-26",
+   "label": "summary",
+   "title_te": "ఫ్లూలో ఈ లక్షణాలు ఉంటే వెంటనే ఆసుపత్రికి",
+   "body_te": "శ్వాస ఆడకపోవడం, ఛాతీలో ఆగని నొప్పి, తికమక, మూర్ఛ, తీవ్ర నీరసం పెద్దవారిలో ప్రమాద సూచనలు. ఇవి ఉంటే వెంటనే వైద్య సహాయం పొందండి. 65 ఏళ్లు దాటినవారు, గర్భిణులు, చిన్న పిల్లలకు ప్రమాదం ఎక్కువ.",
+   "title": "Flu: get medical help at once for these signs",
+   "body": "In adults, trouble breathing, lasting chest pain, confusion, seizures and severe weakness are danger signs. Get medical care right away. People over 65, pregnant women and small children are at higher risk.",
+   "src": [
+    {
+     "name": "CDC",
+     "url": "https://www.cdc.gov/flu/signs-symptoms/index.html"
+    }
+   ],
+   "credit": "Source: CDC. CDC ఈ యాప్‌ను సమర్థించడం లేదు / CDC does not endorse this app."
+  },
+  {
+   "sec": "health",
+   "id": "h-sleep",
+   "pub": "2025-12-09",
+   "label": "summary",
+   "title_te": "పెద్దలకు రోజుకు 7 నుంచి 9 గంటల నిద్ర కావాలి",
+   "body_te": "రోజూ ఒకే సమయానికి పడుకోండి, లేవండి. మధ్యాహ్నం 3 తర్వాత కునుకు, సాయంత్రం కాఫీ, టీ తగ్గించండి. పడకగదిలో ఫోన్, టీవీ లేకుండా చూసుకోండి.",
+   "title": "Adults need 7 to 9 hours of sleep",
+   "body": "Go to bed and get up at the same time each day. Avoid naps after 3 pm and cut down on caffeine later in the day. Keep screens out of the bedroom.",
+   "src": [
+    {
+     "name": "MedlinePlus",
+     "url": "https://medlineplus.gov/healthysleep.html"
+    }
+   ],
+   "credit": "Source: MedlinePlus, National Library of Medicine."
+  },
+  {
+   "sec": "health",
+   "id": "h-iron",
+   "pub": "2024-06-24",
+   "label": "summary",
+   "title_te": "అలసటగా ఉంటుందా? ఐరన్ తక్కువ కావచ్చు",
+   "body_te": "ఐరన్ తగ్గితే రక్తహీనత, అలసట, ఏకాగ్రత లోపం రావచ్చు. బీన్స్, పప్పుధాన్యాలు, గింజలు, కొవ్వు తక్కువ మాంసంలో ఐరన్ ఉంటుంది. ఐరన్ మరీ ఎక్కువైనా హాని కలగవచ్చు.",
+   "title": "Often tired? It may be low iron",
+   "body": "Low iron can cause anaemia, tiredness and poor concentration. Beans, lentils, nuts and lean meat contain iron. Too much iron can also be harmful.",
+   "src": [
+    {
+     "name": "MedlinePlus",
+     "url": "https://medlineplus.gov/iron.html"
+    }
+   ],
+   "credit": "Source: MedlinePlus, National Library of Medicine."
+  },
+  {
+   "sec": "food",
+   "id": "f-salt",
+   "pub": "2023-04-17",
+   "label": "summary",
+   "title_te": "రోజుకు ఒక టీస్పూన్ ఉప్పు మించవద్దు",
+   "body_te": "పెద్దలు సోడియంను రోజుకు 2.3 గ్రాముల లోపు ఉంచుకోవాలని అమెరికా మార్గదర్శకాలు చెబుతున్నాయి. అది సుమారు ఒక టీస్పూన్ ఉప్పు. ప్యాకెట్ ఆహారం కొనేటప్పుడు లేబుల్‌పై సోడియం చూడండి.",
+   "title": "Keep salt under one teaspoon a day",
+   "body": "US guidelines say most adults should stay under 2.3 grams of sodium a day. That is about one teaspoon of salt. Check the sodium on the label of packaged food.",
+   "src": [
+    {
+     "name": "MedlinePlus",
+     "url": "https://medlineplus.gov/sodium.html"
+    }
+   ],
+   "credit": "Source: MedlinePlus, National Library of Medicine."
+  },
+  {
+   "sec": "food",
+   "id": "f-fibre",
+   "pub": "2023-04-25",
+   "label": "summary",
+   "title_te": "పీచు పదార్థం నెమ్మదిగా పెంచండి",
+   "body_te": "ముడి ధాన్యాలు, గింజలు, పండ్లు, కూరగాయల్లో పీచు ఉంటుంది. ఇది జీర్ణానికి, మలబద్ధకం తగ్గడానికి సాయపడుతుంది. ఒక్కసారిగా పెంచితే గ్యాస్, కడుపు ఉబ్బరం రావచ్చు.",
+   "title": "Add fibre slowly",
+   "body": "Whole grains, nuts, seeds, fruit and vegetables have fibre. It helps digestion and prevents constipation. Adding too much too fast can cause gas and bloating.",
+   "src": [
+    {
+     "name": "MedlinePlus",
+     "url": "https://medlineplus.gov/dietaryfiber.html"
+    }
+   ],
+   "credit": "Source: MedlinePlus, National Library of Medicine."
+  },
+  {
+   "sec": "food",
+   "id": "f-calcium",
+   "pub": "2026-12-15",
+   "label": "summary",
+   "title_te": "ఎముకలకు కాల్షియం: పాలు, ఆకుకూరలు",
+   "body_te": "శరీరంలోని కాల్షియంలో ఎక్కువ భాగం ఎముకలు, పళ్లలో ఉంటుంది. పాల పదార్థాలు, కొన్ని ఆకుకూరలు, మెత్తని ముళ్లున్న చేపల్లో ఇది దొరుకుతుంది. ఎంత కావాలో వయసును బట్టి మారుతుంది.",
+   "title": "Calcium for bones: milk and greens",
+   "body": "Most of the body’s calcium is in bones and teeth. Dairy, some leafy greens and fish with soft bones are good sources. How much you need depends on your age.",
+   "src": [
+    {
+     "name": "MedlinePlus",
+     "url": "https://medlineplus.gov/calcium.html"
+    }
+   ],
+   "credit": "Source: MedlinePlus, National Library of Medicine."
+  },
+  {
+   "sec": "food",
+   "id": "f-egg",
+   "pub": "2025-01-31",
+   "label": "summary",
+   "title_te": "గుడ్డు పూర్తిగా ఉడకనివ్వండి",
+   "body_te": "తెల్లసొన, పచ్చసొన రెండూ గట్టిపడే వరకు గుడ్డు ఉడికించండి. పచ్చి గుడ్డు కలిపిన పదార్థాలు తినకండి.",
+   "title": "Cook eggs all the way through",
+   "body": "Cook eggs until both the white and the yolk are firm. Avoid foods made with raw egg.",
+   "src": [
+    {
+     "name": "CDC",
+     "url": "https://www.cdc.gov/food-safety/foods/safer-food-choices.html"
+    }
+   ],
+   "credit": "Source: CDC. CDC ఈ యాప్‌ను సమర్థించడం లేదు / CDC does not endorse this app."
+  },
+  {
+   "sec": "food",
+   "id": "f-milk",
+   "pub": "2025-01-31",
+   "label": "summary",
+   "title_te": "పాశ్చరైజ్ చేసిన పాలే వాడండి",
+   "body_te": "పాలు, పెరుగు, పనీర్ వంటివి పాశ్చరైజ్ చేసిన పాలతో చేసినవే ఎంచుకోండి. పచ్చి పాలు, వాటితో చేసిన పదార్థాలు మానుకోండి.",
+   "title": "Choose pasteurised milk",
+   "body": "Choose pasteurised milk and foods made from it, such as curd and paneer. Avoid raw milk and foods made from raw milk.",
+   "src": [
+    {
+     "name": "CDC",
+     "url": "https://www.cdc.gov/food-safety/foods/safer-food-choices.html"
+    }
+   ],
+   "credit": "Source: CDC. CDC ఈ యాప్‌ను సమర్థించడం లేదు / CDC does not endorse this app."
+  },
+  {
+   "sec": "food",
+   "id": "f-veg",
+   "pub": "2025-01-31",
+   "label": "summary",
+   "title_te": "కూరగాయలు, పండ్లు కడిగాకే వాడండి",
+   "body_te": "ఆకుకూరలతో సహా అన్ని కూరగాయలు, పండ్లు కడగండి. వీలైతే కడిగాక వండుకోండి. మొలకలను పచ్చిగా కాకుండా బాగా వేడిగా ఉడికించి తినండి.",
+   "title": "Wash fruit and vegetables first",
+   "body": "Wash all fruit and vegetables, including leafy greens, and cook them after washing if you can. Cook sprouts until steaming hot instead of eating them raw.",
+   "src": [
+    {
+     "name": "CDC",
+     "url": "https://www.cdc.gov/food-safety/foods/safer-food-choices.html"
+    }
+   ],
+   "credit": "Source: CDC. CDC ఈ యాప్‌ను సమర్థించడం లేదు / CDC does not endorse this app."
+  },
+  {
+   "sec": "food",
+   "id": "f-chicken",
+   "pub": "2025-01-31",
+   "label": "summary",
+   "title_te": "చికెన్, చేపలు పూర్తిగా ఉడకాలి",
+   "body_te": "చికెన్ లోపలి వేడి 74°C (165°F) చేరాలి. చేప ముక్క ఫోర్క్‌తో సులభంగా విడిపోయే వరకు వండండి. సగం ఉడికిన మాంసం, చేపలు తినకండి.",
+   "title": "Cook chicken and fish fully",
+   "body": "Chicken should reach 74°C (165°F) inside. Cook fish until it flakes easily with a fork. Avoid undercooked meat and fish.",
+   "src": [
+    {
+     "name": "CDC",
+     "url": "https://www.cdc.gov/food-safety/foods/safer-food-choices.html"
+    }
+   ],
+   "credit": "Source: CDC. CDC ఈ యాప్‌ను సమర్థించడం లేదు / CDC does not endorse this app."
+  },
+  {
+   "sec": "money",
+   "id": "m-phish",
+   "pub": "",
+   "label": "summary",
+   "title_te": "ఆదాయపు పన్ను పేరుతో వచ్చే మోసపు ఈమెయిళ్లు",
+   "body_te": "ఆదాయపు పన్ను శాఖ ఈమెయిల్‌లో పిన్, పాస్‌వర్డ్, కార్డు వివరాలు అడగదు. \"రీఫండ్\" లింకులు నొక్కవద్దు. అనుమానాస్పద మెయిల్‌ను webmanager@incometax.gov.in కు పంపి, తర్వాత తొలగించండి.",
+   "title": "Fake income tax emails",
+   "body": "The Income Tax Department never asks for PINs, passwords or card details by email. Do not tap \"refund\" links. Forward suspicious mail to webmanager@incometax.gov.in, then delete it.",
+   "src": [
+    {
+     "name": "Income Tax Department",
+     "url": "https://www.incometaxindia.gov.in/report-phishing"
+    }
+   ]
+  },
+  {
+   "sec": "money",
+   "id": "m-1930",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "ఆన్‌లైన్‌లో డబ్బు పోతే వెంటనే 1930",
+   "body_te": "ఆన్‌లైన్ ఆర్థిక మోసం జరిగితే వెంటనే 1930కి ఫోన్ చేయండి. ఇతర సైబర్ నేరాలను cybercrime.gov.in లో ఫిర్యాదు చేయవచ్చు.",
+   "title": "Lost money online? Call 1930 at once",
+   "body": "For online money fraud, call 1930 immediately. Other cybercrimes can be reported at cybercrime.gov.in.",
+   "src": [
+    {
+     "name": "Press Information Bureau",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357597&reg=3&lang=1"
+    }
+   ]
+  },
+  {
+   "sec": "money",
+   "id": "m-senior",
+   "pub": "2026-04-30",
+   "label": "summary",
+   "title_te": "60 ఏళ్లు దాటారా? అడ్వాన్స్ ట్యాక్స్ అవసరం లేకపోవచ్చు",
+   "body_te": "భారత్‌లో నివసించే 60 ఏళ్లు, ఆపై వారికి వ్యాపార, వృత్తి ఆదాయం లేకపోతే అడ్వాన్స్ ట్యాక్స్ కట్టనవసరం లేదు. రిటర్న్ దాఖలు చేయడం వేరే విషయం.",
+   "title": "Over 60? You may not need to pay advance tax",
+   "body": "Residents aged 60 or over with no business or professional income do not have to pay advance tax. Filing a return is a separate matter.",
+   "src": [
+    {
+     "name": "Income Tax Department",
+     "url": "https://www.incometaxindia.gov.in/individual"
+    }
+   ]
+  },
+  {
+   "sec": "money",
+   "id": "m-mustfile",
+   "pub": "2026-04-30",
+   "label": "summary",
+   "title_te": "ఆదాయం తక్కువైనా రిటర్న్ తప్పనిసరి కావచ్చు",
+   "body_te": "విదేశీ ప్రయాణానికి రూ.2 లక్షలకు మించి ఖర్చు చేసినా, కరెంట్ ఖాతాల్లో రూ.1 కోటికి మించి జమ చేసినా రిటర్న్ దాఖలు చేయాలి. ఆదాయం పరిమితి లోపు ఉన్నా ఇది వర్తిస్తుంది.",
+   "title": "You may have to file even with low income",
+   "body": "You must file a return if you spent over ₹2 lakh on foreign travel or put over ₹1 crore in current accounts. This applies even if your income is under the limit.",
+   "src": [
+    {
+     "name": "Income Tax Department",
+     "url": "https://www.incometaxindia.gov.in/individual"
+    }
+   ]
+  },
+  {
+   "sec": "money",
+   "id": "m-refund",
+   "pub": "",
+   "label": "summary",
+   "title_te": "రీఫండ్ రావాలంటే బ్యాంకు ఖాతా ధృవీకరించండి",
+   "body_te": "ఆదాయపు పన్ను రీఫండ్ ధృవీకరించిన (validated) బ్యాంకు ఖాతాకే వస్తుంది. ఆ ఖాతా మీ PANతో అనుసంధానమై, వాడుకలో ఉండాలి. ఈ-ఫైలింగ్ పోర్టల్‌లో \"My Bank Account\"లో చూసుకోండి.",
+   "title": "Validate your bank account to get a refund",
+   "body": "Income tax refunds go only to a validated bank account. The account must be active and linked to your PAN. Check \"My Bank Account\" on the e-filing portal.",
+   "src": [
+    {
+     "name": "Income Tax e-Filing",
+     "url": "https://www.incometax.gov.in/iec/foportal/help/my-bank-account-faq"
+    }
+   ]
+  },
+  {
+   "sec": "money",
+   "id": "m-advance",
+   "pub": "",
+   "label": "summary",
+   "title_te": "అడ్వాన్స్ ట్యాక్స్: చివరి వాయిదా మార్చి 15",
+   "body_te": "TDS పోగా కట్టాల్సిన పన్ను రూ.10,000 లేదా ఎక్కువైతే అడ్వాన్స్ ట్యాక్స్ కట్టాలి. వాయిదాలు జూన్ 15, సెప్టెంబర్ 15, డిసెంబర్ 15, మార్చి 15. జీతం ఆదాయం మాత్రమే ఉన్నవారికి ఇది అవసరం లేదు.",
+   "title": "Advance tax: the last instalment is due on 15 March",
+   "body": "You must pay advance tax if the tax left after TDS is ₹10,000 or more. Instalments are due on 15 June, 15 September, 15 December and 15 March. People with only salary income are exempt.",
+   "src": [
+    {
+     "name": "Income Tax Department",
+     "url": "https://www.incometaxindia.gov.in/documents/d/guest/faq-on-advance-tax"
+    }
+   ]
+  },
+  {
+   "sec": "money",
+   "id": "m-status",
+   "pub": "",
+   "label": "summary",
+   "title_te": "రీఫండ్ ఎక్కడిదాకా వచ్చిందో ఇలా చూడండి",
+   "body_te": "ఈ-ఫైలింగ్ పోర్టల్‌లో లాగిన్ అయి e-File > Income Tax Returns > View Filed Returns తెరవండి. సంవత్సరం ఎంచుకుని View Details నొక్కితే రీఫండ్ స్థితి కనిపిస్తుంది.",
+   "title": "How to check your tax refund",
+   "body": "Log in to the e-filing portal and open e-File > Income Tax Returns > View Filed Returns. Pick the year and tap View Details to see the refund status.",
+   "src": [
+    {
+     "name": "Income Tax e-Filing",
+     "url": "https://www.incometax.gov.in/iec/foportal/help/refund_status_user_manual?mobile-app=1"
+    }
+   ]
+  },
+  {
+   "sec": "weather",
+   "id": "we-hyd",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "హైదరాబాద్: ఉదయం పొగమంచు, పగలు 32°C",
+   "body_te": "డిసెంబర్ 31న హైదరాబాద్‌లో తెల్లవారుజామున పొగమంచు ఉంటుందని భారత వాతావరణ శాఖ (IMD) అంచనా. కనిష్ఠం 20°C, గరిష్ఠం 32°C ఉండవచ్చు.",
+   "title": "Hyderabad: morning fog, 32°C by day",
+   "body": "The India Meteorological Department (IMD) expects fog or mist in Hyderabad early on 31 December. The low is about 20°C and the high about 32°C.",
+   "src": [
+    {
+     "name": "The South First (IMD)",
+     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-31-december/"
+    }
+   ]
+  },
+  {
+   "sec": "weather",
+   "id": "we-amv",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "అమరావతి: పాక్షికంగా మేఘాలు, 33°C",
+   "body_te": "డిసెంబర్ 31న అమరావతిలో పాక్షికంగా మేఘాలు, మసక వాతావరణం ఉంటుందని IMD అంచనా. కనిష్ఠం 24°C, గరిష్ఠం 33°C. ఎలాంటి హెచ్చరికా లేదు.",
+   "title": "Amaravati: partly cloudy, 33°C",
+   "body": "IMD expects partly cloudy skies with haze in Amaravati on 31 December. The low is about 24°C and the high about 33°C. There is no warning.",
+   "src": [
+    {
+     "name": "The South First (IMD)",
+     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-31-december/"
+    }
+   ],
+   "vis": "sun"
+  },
+  {
+   "sec": "weather",
+   "id": "we-tgfog",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "తెలంగాణలో మరో నాలుగు రోజులు ఉదయం పొగమంచు",
+   "body_te": "తెలంగాణలోని పలు జిల్లాల్లో ఉదయం 5 నుంచి 9 గంటల మధ్య దట్టమైన పొగమంచు ఉండవచ్చని \"తెలంగాణ వెదర్‌మ్యాన్\" అంచనా వేశారు. ఇది IMD ప్రకటన కాదు. ఉదయం ప్రయాణాల్లో జాగ్రత్తగా ఉండండి.",
+   "title": "Morning fog in Telangana for four more days",
+   "body": "The forecaster known as Telangana Weatherman expects dense fog between 5 and 9 am in many Telangana districts. This is not an IMD bulletin. Take care on early morning journeys.",
+   "src": [
+    {
+     "name": "The Pioneer",
+     "url": "https://dailypioneer.com/telangana/dense-morning-fog-to-continue-in-telangana-on-december-31-warm-nights-to-continue"
+    }
+   ]
+  }
+ ]
+}
