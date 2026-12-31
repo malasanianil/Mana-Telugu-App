@@ -115,6 +115,9 @@
      "name": "News On AIR",
      "url": "https://newsonair.gov.in/centre-constitutes-delimitation-commission-to-redraw-boundaries-of-lok-sabha-and-state-assembly-constituencies-in-view-of-changes-in-population/"
     }
+   ],
+   "same": [
+    "t-2026-12-31-06-1"
    ]
   },
   {
@@ -131,7 +134,11 @@
      "name": "Press Information Bureau",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357576&reg=3&lang=1"
     }
-   ]
+   ],
+   "same": [
+    "t-2026-12-31-06-5"
+   ],
+   "vis": "health"
   },
   {
    "sec": "india",
@@ -147,7 +154,8 @@
      "name": "Press Information Bureau",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357597&reg=3&lang=1"
     }
-   ]
+   ],
+   "vis": "chip"
   },
   {
    "sec": "india",
@@ -199,7 +207,11 @@
      "name": "The Hans India",
      "url": "https://www.thehansindia.com/news/cities/vijayawada/organ-donations-nearly-triple-in-three-years-in-andhra-pradesh-1157844"
     }
-   ]
+   ],
+   "same": [
+    "t-2026-12-31-16-8"
+   ],
+   "vis": "health"
   },
   {
    "sec": "ap",
@@ -219,7 +231,8 @@
      "name": "The Hans India",
      "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471"
     }
-   ]
+   ],
+   "vis": "chip"
   },
   {
    "sec": "ap",
@@ -239,7 +252,8 @@
      "name": "The Hans India",
      "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471"
     }
-   ]
+   ],
+   "vis": "water"
   },
   {
    "sec": "ap",
@@ -259,7 +273,8 @@
      "name": "The Hans India",
      "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471"
     }
-   ]
+   ],
+   "vis": "chip"
   },
   {
    "sec": "tg",
@@ -279,7 +294,8 @@
      "name": "The Hans India",
      "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-promotes-17-ips-officers-ahead-of-new-year-1157702"
     }
-   ]
+   ],
+   "vis": "police"
   },
   {
    "sec": "tg",
@@ -299,7 +315,11 @@
      "name": "The Hans India",
      "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-extends-100-road-tax-exemption-for-evs-till-dec-2027-1157458"
     }
-   ]
+   ],
+   "same": [
+    "t-2026-12-30-16-1"
+   ],
+   "vis": "road"
   },
   {
    "sec": "tg",
@@ -319,7 +339,8 @@
      "name": "Metro India",
      "url": "https://www.metroindia.net/news/articlenews/rythu-bharosa-funds-on-february-48511"
     }
-   ]
+   ],
+   "vis": "water"
   },
   {
    "sec": "tg",
@@ -383,7 +404,11 @@
      "te": "ఈ విధానంతో తెలంగాణ సీట్లు 50% పెరుగుతాయని డిసెంబర్ 29న రాష్ట్ర అధ్యక్షుడు రామచందర్ రావు అన్నారు.",
      "en": "State president N. Ramchander Rao said on 29 December that the formula would raise Telangana’s seats by 50%."
     }
-   ]
+   ],
+   "same": [
+    "t-2026-12-30-16-4"
+   ],
+   "vis": "ballot"
   },
   {
    "sec": "politics",
@@ -623,6 +648,9 @@
      "name": "The Hans India",
      "url": "https://www.thehansindia.com/cinema/tollywood/rashmika-mandannas-mysaa-censor-report-is-out-1157635"
     }
+   ],
+   "same": [
+    "t-2026-12-28-06-10"
    ]
   },
   {
@@ -663,7 +691,11 @@
      "name": "Pinkvilla",
      "url": "https://www.pinkvilla.com/entertainment/south/alias-rukmini-ott-release-when-and-where-to-watch-nithiins-romantic-comedy-presented-by-nani-online-1407153"
     }
-   ]
+   ],
+   "same": [
+    "t-2026-12-28-06-9"
+   ],
+   "vis": "ott"
   },
   {
    "sec": "social",
@@ -724,7 +756,8 @@
      "name": "Hello Vizag",
      "url": "https://news.hellovizag.in/andhra-pradesh-to-organise-tourism-festivals-across-the-state-from-january-2027"
     }
-   ]
+   ],
+   "vis": "plane"
   },
   {
    "sec": "health",
@@ -1106,7 +1139,8 @@
      "name": "The South First (IMD)",
      "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-31-december/"
     }
-   ]
+   ],
+   "vis": "sun"
   },
   {
    "sec": "weather",
