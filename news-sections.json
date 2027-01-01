@@ -30,7 +30,7 @@
    "en": "Politics",
    "freq_te": "రోజూ",
    "freq": "daily",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "note_te": "ఇవి ఆయా పార్టీలు, నాయకులు చెప్పిన మాటలు. ఇవి నిజమని మేము నిర్ధారించలేదు.",
    "note": "These are claims made by the parties and leaders named. We have not verified them."
   },
@@ -40,7 +40,7 @@
    "en": "Fact check",
    "freq_te": "కొత్తవి వచ్చినప్పుడు",
    "freq": "when published",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "ent",
@@ -410,6 +410,146 @@
   },
   {
    "sec": "politics",
+   "id": "po-oocyte",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "అండాల సేకరణ కేసు: అసెంబ్లీలో సీఎం, కేటీఆర్ వాదనలు",
+   "body_te": "అక్రమంగా మహిళల అండాల సేకరణ జరిగిందన్న కేసుపై డిసెంబర్ 30న తెలంగాణ అసెంబ్లీలో చర్చ జరిగింది. పోలీసుల దర్యాప్తు కొనసాగుతోంది; ఆరోపణలు ఇంకా రుజువు కాలేదు.",
+   "title": "Egg donation case: CM and KTR argue in the Assembly",
+   "body": "On 30 December the Telangana Assembly debated a case about alleged illegal collection of women’s eggs. The police investigation continues and the allegations are not proven.",
+   "src": [
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/ktr-demands-sitting-judge-probe-into-alleged-healthcare-irregularities"
+    },
+    {
+     "name": "The Mango News",
+     "url": "https://themangonews.com/telangana/telangana-assembly-witnesses-heated-debate-as-cm-revanth-reddy-offers-high-court-probe-into-oocyte-racket/"
+    }
+   ],
+   "views": [
+    {
+     "who_te": "కాంగ్రెస్ ప్రభుత్వం",
+     "who": "Congress government",
+     "te": "సిట్టింగ్ హైకోర్టు జడ్జితో విచారణకు సిద్ధమని, ఇది రాజకీయ కక్ష కాదని సీఎం రేవంత్ రెడ్డి అన్నారు.",
+     "en": "Chief Minister Revanth Reddy said he is ready for a probe by a sitting High Court judge and denied any vendetta."
+    },
+    {
+     "who_te": "BRS",
+     "who": "BRS",
+     "te": "తమ కుటుంబానికి సంబంధం లేదని, ఇతర సంస్థలపైనా సిట్టింగ్ జడ్జితో విచారణ జరపాలని కేటీఆర్ అన్నారు.",
+     "en": "K.T. Rama Rao denied his family was involved and asked for a sitting judge to probe other companies too."
+    }
+   ]
+  },
+  {
+   "sec": "politics",
+   "id": "po-bauxite",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "బాక్సైట్ తవ్వకాలపై వైఎస్సార్సీపీ ఆరోపణ, ప్రభుత్వ సమాధానం",
+   "body_te": "ఏజెన్సీ ప్రాంతాల్లో బాక్సైట్ తవ్వకాలపై వైఎస్సార్సీపీ, ఏపీ కూటమి ప్రభుత్వం పరస్పరం విభేదించాయి. రెండు వైపుల మాటలూ కింద ఉన్నాయి.",
+   "title": "Bauxite mining: YSRCP’s charge and the government’s reply",
+   "body": "YSRCP and the Andhra Pradesh coalition government disagree over bauxite mining in the Agency areas. Both sides are given below.",
+   "src": [
+    {
+     "name": "YSR Congress Party",
+     "url": "https://www.ysrcongress.com/special-news/andhra-pradesh-bauxite-mining-107299"
+    },
+    {
+     "name": "The Hans India (YSRCP)",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/jagan-warns-naidu-over-bauxite-mining-1157838"
+    },
+    {
+     "name": "The Hans India (minister)",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/no-bauxite-nods-jagan-is-lying-says-agriculture-minister-k-atchannaidu-1157840"
+    }
+   ],
+   "views": [
+    {
+     "who_te": "వైఎస్సార్సీపీ",
+     "who": "YSRCP",
+     "te": "2019లో రద్దు చేసిన లీజులను మళ్లీ పరిశీలిస్తామని ప్రభుత్వం కోర్టులో చెప్పిందని జగన్ ఆరోపించారు.",
+     "en": "Y.S. Jagan Mohan Reddy alleged the government told a court it would look again at leases cancelled in 2019."
+    },
+    {
+     "who_te": "ఏపీ ప్రభుత్వం",
+     "who": "AP government",
+     "te": "బాక్సైట్ తవ్వకాలకు ఎవరికీ అనుమతి ఇవ్వలేదని, ఆరోపణలు నిరాధారమని మంత్రి అచ్చెన్నాయుడు అన్నారు.",
+     "en": "Minister K. Atchannaidu said no one has been given permission to mine bauxite and called the charge baseless."
+    }
+   ]
+  },
+  {
+   "sec": "politics",
+   "id": "po-rayachoti",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "రాయచోటి జిల్లా కేంద్రం హోదా కోసం వైఎస్సార్సీపీ ర్యాలీ",
+   "body_te": "రాయచోటికి జిల్లా కేంద్రం హోదా తిరిగి ఇవ్వాలని కోరుతూ డిసెంబర్ 31న శాంతియుత ర్యాలీ చేశామని వైఎస్సార్సీపీ తెలిపింది.",
+   "title": "YSRCP rally over Rayachoti’s district headquarters status",
+   "body": "YSRCP said it held a peaceful rally on 31 December asking for Rayachoti to be made a district headquarters again.",
+   "src": [
+    {
+     "name": "YSR Congress Party",
+     "url": "https://www.ysrcongress.com/top-stories/peaceful-protest-rally-restore-107301"
+    }
+   ],
+   "views": [
+    {
+     "who_te": "వైఎస్సార్సీపీ",
+     "who": "YSRCP",
+     "te": "సుమారు ఏడాది క్రితం హోదా పోయిందని, సమస్య ఇంకా తీరలేదని పార్టీ అంటోంది.",
+     "en": "The party says the status was lost about a year ago and the matter is still not settled."
+    },
+    {
+     "who_te": "ఏపీ ప్రభుత్వం",
+     "who": "AP government",
+     "te": "ఈ ర్యాలీపై ప్రభుత్వ స్పందన మాకు కనిపించలేదు.",
+     "en": "We found no government response to this rally."
+    }
+   ]
+  },
+  {
+   "sec": "politics",
+   "id": "po-rushikonda",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "రుషికొండ భవనాలు ప్రజలకు తెరవడంపై వాదనలు",
+   "body_te": "విశాఖపట్నంలోని రుషికొండ భవన సముదాయాన్ని ప్రభుత్వం డిసెంబర్ 27న ప్రజల సందర్శనకు తెరిచింది. దీనిపై మంత్రి, వైఎస్సార్‌సీపీ వేర్వేరు వాదనలు వినిపించాయి.",
+   "title": "Rushikonda complex opens to visitors: two views",
+   "body": "The government opened the Rushikonda complex in Visakhapatnam to visitors on 27 December. The minister and YSRCP gave different views.",
+   "src": [
+    {
+     "name": "The Hans India (minister)",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/rushikonda-opening-a-social-audit-not-vendetta-durgesh-1157386"
+    },
+    {
+     "name": "The Hans India (YSRCP)",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/ysrcp-questions-naidus-change-of-stand-on-rushikonda-1157384"
+    },
+    {
+     "name": "Munsif Daily",
+     "url": "https://munsifdaily.com/rushikonda-palace-opens-to-public-amid-renewed/"
+    }
+   ],
+   "views": [
+    {
+     "who_te": "ఏపీ ప్రభుత్వం",
+     "who": "AP government",
+     "te": "ప్రజాధనం ఎలా ఖర్చయిందో చూసే హక్కు ప్రజలకు ఉందని, ఇది కక్ష సాధింపు కాదని మంత్రి కందుల దుర్గేష్ అన్నారు.",
+     "en": "Minister Kandula Durgesh said people have a right to see how public money was spent and that this is not vendetta."
+    },
+    {
+     "who_te": "వైఎస్సార్‌సీపీ",
+     "who": "YSRCP",
+     "te": "\"జగన్ ప్యాలెస్\" అన్నవారే ఇప్పుడు పర్యాటక ఆస్తిగా చూపుతున్నారని మాజీ ఎంపీ మార్గాని భరత్ విమర్శించారు.",
+     "en": "Former MP Margani Bharat said those who called it “Jagan’s Palace” now present it as a tourism asset."
+    }
+   ]
+  },
+  {
+   "sec": "politics",
    "id": "po-delim",
    "pub": "2026-12-30",
    "label": "summary",
@@ -457,138 +597,18 @@
    "vis": "ballot"
   },
   {
-   "sec": "politics",
-   "id": "po-bauxite",
-   "pub": "2026-12-31",
-   "label": "summary",
-   "title_te": "బాక్సైట్ తవ్వకాలపై వైఎస్సార్సీపీ ఆరోపణ, ప్రభుత్వ సమాధానం",
-   "body_te": "ఏజెన్సీ ప్రాంతాల్లో బాక్సైట్ తవ్వకాలపై వైఎస్సార్సీపీ, ఏపీ కూటమి ప్రభుత్వం పరస్పరం విభేదించాయి. రెండు వైపుల మాటలూ కింద ఉన్నాయి.",
-   "title": "Bauxite mining: YSRCP’s charge and the government’s reply",
-   "body": "YSRCP and the Andhra Pradesh coalition government disagree over bauxite mining in the Agency areas. Both sides are given below.",
-   "src": [
-    {
-     "name": "YSR Congress Party",
-     "url": "https://www.ysrcongress.com/special-news/andhra-pradesh-bauxite-mining-107299"
-    },
-    {
-     "name": "The Hans India (YSRCP)",
-     "url": "https://www.thehansindia.com/news/cities/amaravati/jagan-warns-naidu-over-bauxite-mining-1157838"
-    },
-    {
-     "name": "The Hans India (minister)",
-     "url": "https://www.thehansindia.com/news/cities/amaravati/no-bauxite-nods-jagan-is-lying-says-agriculture-minister-k-atchannaidu-1157840"
-    }
-   ],
-   "views": [
-    {
-     "who_te": "వైఎస్సార్సీపీ",
-     "who": "YSRCP",
-     "te": "2019లో రద్దు చేసిన లీజులను మళ్లీ పరిశీలిస్తామని ప్రభుత్వం కోర్టులో చెప్పిందని జగన్ ఆరోపించారు.",
-     "en": "Y.S. Jagan Mohan Reddy alleged the government told a court it would look again at leases cancelled in 2019."
-    },
-    {
-     "who_te": "ఏపీ ప్రభుత్వం",
-     "who": "AP government",
-     "te": "బాక్సైట్ తవ్వకాలకు ఎవరికీ అనుమతి ఇవ్వలేదని, ఆరోపణలు నిరాధారమని మంత్రి అచ్చెన్నాయుడు అన్నారు.",
-     "en": "Minister K. Atchannaidu said no one has been given permission to mine bauxite and called the charge baseless."
-    }
-   ]
-  },
-  {
-   "sec": "politics",
-   "id": "po-yuva",
-   "pub": "2026-12-29",
-   "label": "summary",
-   "title_te": "రాజీవ్ యువ వికాసం రుణాలపై అసెంబ్లీలో చర్చ",
-   "body_te": "రాజీవ్ యువ వికాసం పథకం ఆలస్యంపై డిసెంబర్ 29న తెలంగాణ అసెంబ్లీలో BRS, ప్రభుత్వం మధ్య వాదన జరిగింది.",
-   "title": "Assembly debate over Rajiv Yuva Vikasam loans",
-   "body": "BRS and the government argued in the Telangana Assembly on 29 December over delays in the Rajiv Yuva Vikasam scheme.",
-   "src": [
-    {
-     "name": "Telangana Today",
-     "url": "https://telanganatoday.com/harish-rao-questions-delay-in-rajiv-yuva-vikasam-scheme-implementation"
-    },
-    {
-     "name": "ఆంధ్రజ్యోతి",
-     "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/rajiv-yuva-vikasam-scheme-loan-distribution-beneficiary-selection-telangana-suri-1590402.html"
-    }
-   ],
-   "views": [
-    {
-     "who_te": "BRS",
-     "who": "BRS",
-     "te": "16 లక్షల మందికి పైగా దరఖాస్తు చేసినా ఎవరికీ రుణం అందలేదని, తేదీ చెప్పాలని హరీశ్ రావు అన్నారు.",
-     "en": "T. Harish Rao said over 16 lakh people applied but no one has received a loan, and asked for a date."
-    },
-    {
-     "who_te": "తెలంగాణ ప్రభుత్వం",
-     "who": "Telangana government",
-     "te": "పథకాన్ని దశలవారీగా అమలు చేస్తామని మంత్రి అడ్లూరి లక్ష్మణ్ కుమార్ అన్నారు.",
-     "en": "Minister Adluri Laxman Kumar said the scheme will be carried out in phases."
-    }
-   ]
-  },
-  {
-   "sec": "politics",
-   "id": "po-rayachoti",
-   "pub": "2026-12-31",
-   "label": "summary",
-   "title_te": "రాయచోటి జిల్లా కేంద్రం హోదా కోసం వైఎస్సార్సీపీ ర్యాలీ",
-   "body_te": "రాయచోటికి జిల్లా కేంద్రం హోదా తిరిగి ఇవ్వాలని కోరుతూ డిసెంబర్ 31న శాంతియుత ర్యాలీ చేశామని వైఎస్సార్సీపీ తెలిపింది.",
-   "title": "YSRCP rally over Rayachoti’s district headquarters status",
-   "body": "YSRCP said it held a peaceful rally on 31 December asking for Rayachoti to be made a district headquarters again.",
-   "src": [
-    {
-     "name": "YSR Congress Party",
-     "url": "https://www.ysrcongress.com/top-stories/peaceful-protest-rally-restore-107301"
-    }
-   ],
-   "views": [
-    {
-     "who_te": "వైఎస్సార్సీపీ",
-     "who": "YSRCP",
-     "te": "సుమారు ఏడాది క్రితం హోదా పోయిందని, సమస్య ఇంకా తీరలేదని పార్టీ అంటోంది.",
-     "en": "The party says the status was lost about a year ago and the matter is still not settled."
-    },
-    {
-     "who_te": "ఏపీ ప్రభుత్వం",
-     "who": "AP government",
-     "te": "ఈ ర్యాలీపై ప్రభుత్వ స్పందన మాకు కనిపించలేదు.",
-     "en": "We found no government response to this rally."
-    }
-   ]
-  },
-  {
-   "sec": "politics",
-   "id": "po-drought",
+   "sec": "fact",
+   "id": "fc-challan",
    "pub": "2026-12-30",
    "label": "summary",
-   "title_te": "రూ.30,000 కోట్ల కరువు ప్యాకేజీపై ప్రభుత్వం, BRS",
-   "body_te": "ఎల్ నినో ప్రభావంపై తెలంగాణ ప్రభుత్వం ప్రతిపాదించిన ప్యాకేజీపై డిసెంబర్ 30న భిన్నాభిప్రాయాలు వచ్చాయి.",
-   "title": "₹30,000 crore drought package: government and BRS",
-   "body": "The Telangana government’s proposed El Niño package drew different views on 30 December.",
+   "title_te": "నకిలీ ఈ-చలాన్ SMSలతో జాగ్రత్త",
+   "body_te": "ట్రాఫిక్ చలాన్ కట్టాలంటూ నకిలీ లింకులతో SMSలు వస్తున్నాయని కేంద్ర రవాణా శాఖ హెచ్చరించింది. చలాన్‌ను అధికారిక ఈ-చలాన్ పోర్టల్‌లోనే చూసుకోవాలి. మోసపోతే 1930కి ఫోన్ చేయండి.",
+   "title": "Beware of fake e-challan messages",
+   "body": "The road transport ministry warns of SMS messages with fake links asking people to pay a traffic challan. Check challans only on the official e-challan portal. If you are cheated, call 1930.",
    "src": [
     {
-     "name": "AP7AM",
-     "url": "https://www.ap7am.com/en/142562/telangana-cm-proposes-rs-30000-crore-package-to-tackle-el-nino"
-    },
-    {
-     "name": "Telangana Today",
-     "url": "https://telanganatoday.com/drought-package-offers-only-empty-assurances-says-harish-rao"
-    }
-   ],
-   "views": [
-    {
-     "who_te": "తెలంగాణ ప్రభుత్వం",
-     "who": "Telangana government",
-     "te": "వచ్చే ఐదు నెలల్లో వ్యవసాయం, ఉపాధి వంటి వాటికి ఈ డబ్బు ఖర్చు చేస్తామని సీఎం రేవంత్ రెడ్డి అన్నారు.",
-     "en": "Chief Minister Revanth Reddy said the money will go to farming, jobs and other needs over the next five months."
-    },
-    {
-     "who_te": "BRS",
-     "who": "BRS",
-     "te": "ఇందులో కొత్త నిధులు సుమారు రూ.1,000 కోట్లేనని, మిగతావి పాత పథకాలేనని హరీశ్ రావు అన్నారు.",
-     "en": "T. Harish Rao said only about ₹1,000 crore is new money and the rest is existing schemes."
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/the-central-government-has-warned-citizens-against-fake-e-challan-sms-messages-and-fraudulent-payment-links/"
     }
    ]
   },
@@ -614,17 +634,21 @@
   },
   {
    "sec": "fact",
-   "id": "fc-challan",
-   "pub": "2026-12-30",
+   "id": "fc-cheque",
+   "pub": "2026-12-24",
    "label": "summary",
-   "title_te": "నకిలీ ఈ-చలాన్ SMSలతో జాగ్రత్త",
-   "body_te": "ట్రాఫిక్ చలాన్ కట్టాలంటూ నకిలీ లింకులతో SMSలు వస్తున్నాయని కేంద్ర రవాణా శాఖ హెచ్చరించింది. చలాన్‌ను అధికారిక ఈ-చలాన్ పోర్టల్‌లోనే చూసుకోవాలి. మోసపోతే 1930కి ఫోన్ చేయండి.",
-   "title": "Beware of fake e-challan messages",
-   "body": "The road transport ministry warns of SMS messages with fake links asking people to pay a traffic challan. Check challans only on the official e-challan portal. If you are cheated, call 1930.",
+   "title_te": "జనవరి 1 నుంచి పాత చెక్ బుక్‌లు చెల్లవు: ఇది అబద్ధం",
+   "body_te": "జనవరి 1, 2027 నుంచి కొత్త చెక్ బుక్ నిబంధనలు వస్తున్నాయని, రూ.50,000 పైబడిన పాత చెక్కులు చెల్లవని ఒక సందేశం తిరిగింది. అలాంటి మార్పు ఏదీ తేవడం లేదని RBI తెలిపింది; ఇది నకిలీ అని PIB ఫ్యాక్ట్ చెక్ కూడా చెప్పింది. ఇప్పుడున్న CTS చెక్కులు వాడుకోవచ్చు.",
+   "title": "Old cheque books invalid from 1 January: false",
+   "body": "A message said new cheque book rules start on 1 January 2027 and old cheques above ₹50,000 would stop working. The RBI says it is making no such change, and PIB Fact Check also called the message fake. Existing CTS cheques can still be used.",
    "src": [
     {
-     "name": "DD News",
-     "url": "https://ddnews.gov.in/the-central-government-has-warned-citizens-against-fake-e-challan-sms-messages-and-fraudulent-payment-links/"
+     "name": "CyberPeace",
+     "url": "https://www.cyberpeace.org/resources/blogs/factcheck-no-rbi-has-not-mandated-replacement-of-all-old-cts-cheque-books-from-january-1-2027"
+    },
+    {
+     "name": "Outlook Money",
+     "url": "https://www.outlookmoney.com/banking/will-your-existing-cheque-books-become-invalid-after-december-31-heres-what-rbi-says"
     }
    ]
   },
@@ -657,22 +681,6 @@
     {
      "name": "Bharat Express",
      "url": "https://english.bharatexpress.com/fact-check/pib-fact-check-debunks-claim-of-2-charge-on-all-online-transactions-312610"
-    }
-   ]
-  },
-  {
-   "sec": "fact",
-   "id": "fc-aadhaar",
-   "pub": "2026-08-14",
-   "label": "summary",
-   "title_te": "ఆధార్‌తో 2% వడ్డీ రుణం: ఇది అబద్ధం",
-   "body_te": "ఆధార్ కార్డు ఉంటే \"ప్రధానమంత్రి యోజన\" కింద 2% వడ్డీకి రుణం ఇస్తారని ఒక సందేశం తిరిగింది. అలాంటి పథకమేదీ లేదని PIB ఫ్యాక్ట్ చెక్ తెలిపింది. వ్యక్తిగత వివరాలు ఇవ్వవద్దు.",
-   "title": "2% loan on an Aadhaar card: false",
-   "body": "A message claimed Aadhaar holders could get a loan at 2% interest under a \"Pradhan Mantri Yojana\". PIB Fact Check says there is no such scheme. Do not share personal details.",
-   "src": [
-    {
-     "name": "Outlook Money",
-     "url": "https://www.outlookmoney.com/news/aadhaar-card-loan-at-2-per-cent-interest-under-pm-scheme-is-fake-pib-fact-check-warns"
     }
    ]
   },
