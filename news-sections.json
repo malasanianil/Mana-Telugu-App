@@ -6,7 +6,7 @@
    "en": "Government: India",
    "freq_te": "రోజూ",
    "freq": "daily",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "ap",
@@ -14,7 +14,7 @@
    "en": "Government: Andhra Pradesh",
    "freq_te": "రోజూ",
    "freq": "daily",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tg",
@@ -22,7 +22,7 @@
    "en": "Government: Telangana",
    "freq_te": "రోజూ",
    "freq": "daily",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "politics",
@@ -97,10 +97,50 @@
    "en": "Weather",
    "freq_te": "రోజూ",
    "freq": "daily",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   }
  ],
  "items": [
+  {
+   "sec": "india",
+   "id": "in-steel",
+   "pub": "2027-01-01",
+   "label": "summary",
+   "title_te": "255 ఉక్కు సంస్థలకు కాలుష్య ఉద్గార పరిమితులు",
+   "body_te": "ఇనుము, ఉక్కు రంగంలోని 255 సంస్థలకు కేంద్రం గ్రీన్‌హౌస్ వాయు ఉద్గార లక్ష్యాలను నిర్ణయించింది. నోటిఫికేషన్ తేదీ డిసెంబర్ 29. లక్ష్యం కంటే తక్కువ ఉద్గారాలు ఉంటే కార్బన్ క్రెడిట్లు పొందవచ్చు; లక్ష్యం చేరకపోతే ఆ లోటుకు సమానమైన క్రెడిట్లు అప్పగించాలి.",
+   "title": "255 steel units get limits on emissions",
+   "body": "The Centre has set greenhouse gas targets for 255 iron and steel units, in a notification dated 29 December. Units that emit less than their target can earn carbon credits. Those that miss it must hand over credits to cover the gap.",
+   "src": [
+    {
+     "name": "Press Information Bureau (Hindi)",
+     "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358063"
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/business/govt-sets-emission-intensity-targets-for-255-iron-and-steel-entities-under-carbon-trading-scheme"
+    }
+   ]
+  },
+  {
+   "sec": "india",
+   "id": "in-tvrules",
+   "pub": "2027-01-01",
+   "label": "summary",
+   "title_te": "టీవీ, రేడియో సేవలకు కొత్త నిబంధనలు",
+   "body_te": "టీవీ ఛానెళ్లు, DTH, IPTV, ప్రైవేట్ FM, కమ్యూనిటీ రేడియోలకు కేంద్రం డిసెంబర్ 31న కొత్త నిబంధనలు నోటిఫై చేసింది. పాత లైసెన్స్ ఒప్పందాల స్థానంలో 2023 టెలికమ్యూనికేషన్స్ చట్టం కింద అనుమతులు ఉంటాయి. దరఖాస్తులు ఆన్‌లైన్ పోర్టల్‌లో చేయాలి.",
+   "title": "New rules for TV and radio services",
+   "body": "On 31 December the Centre notified new rules for TV channels, DTH, IPTV, private FM and community radio. Authorisations under the Telecommunications Act, 2023 replace the old licence agreements. Applications go through an online portal.",
+   "src": [
+    {
+     "name": "Press Information Bureau (Hindi)",
+     "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358087"
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/business/govt-notifies-telecommunications-rules-2026-to-simplify-regulatory-framework-for-tv-radio-broadcasting"
+    }
+   ]
+  },
   {
    "sec": "india",
    "id": "in-delim",
@@ -122,26 +162,6 @@
   },
   {
    "sec": "india",
-   "id": "in-ndps",
-   "pub": "2026-12-31",
-   "label": "summary",
-   "title_te": "మత్తు కలిగించే మందుల ఆన్‌లైన్ అమ్మకం కుదరదు",
-   "body_te": "NDPS చట్టం కిందికి వచ్చే మందులను ఆన్‌లైన్‌లో అమ్మడానికి, ఇంటికి పంపడానికి అనుమతి లేదని కేంద్ర ఆరోగ్య శాఖ తెలిపింది. లైసెన్స్ ఉన్న మందుల షాపుల్లోనే వీటిని అమ్మాలి. తనిఖీలు పెంచాలని రాష్ట్రాలను కోరింది.",
-   "title": "Narcotic medicines cannot be sold online",
-   "body": "The Union Health Ministry says medicines covered by the NDPS law may not be sold or delivered online. Only licensed physical pharmacies may sell them. It has asked states to step up checks.",
-   "src": [
-    {
-     "name": "Press Information Bureau",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357576&reg=3&lang=1"
-    }
-   ],
-   "same": [
-    "t-2026-12-31-06-5"
-   ],
-   "vis": "health"
-  },
-  {
-   "sec": "india",
    "id": "in-online",
    "pub": "2026-12-31",
    "label": "summary",
@@ -159,22 +179,6 @@
   },
   {
    "sec": "india",
-   "id": "in-icas",
-   "pub": "2026-12-31",
-   "label": "summary",
-   "title_te": "సివిల్ అకౌంట్స్ సర్వీస్‌కు 50 ఏళ్లు: ప్రత్యేక స్టాంపు విడుదల",
-   "body_te": "ఇండియన్ సివిల్ అకౌంట్స్ సర్వీస్ 50 ఏళ్లు పూర్తి చేసుకున్న సందర్భంగా ఆర్థిక మంత్రి నిర్మలా సీతారామన్ ఢిల్లీలో \"మై స్టాంప్\" విడుదల చేశారు. 2025-26లో నేరుగా ప్రజల ఖాతాల్లోకి రూ.3.98 లక్షల కోట్లు చేరాయని ప్రకటన తెలిపింది.",
-   "title": "Stamp marks 50 years of the Civil Accounts Service",
-   "body": "Finance minister Nirmala Sitharaman released a \"My Stamp\" in Delhi for 50 years of the Indian Civil Accounts Service. The release says ₹3.98 lakh crore went straight into people’s bank accounts in 2025-26.",
-   "src": [
-    {
-     "name": "Press Information Bureau",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357621&reg=48&lang=1"
-    }
-   ]
-  },
-  {
-   "sec": "india",
    "id": "in-rao",
    "pub": "2026-12-31",
    "label": "summary",
@@ -188,6 +192,48 @@
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357631&reg=3&lang=1"
     }
    ]
+  },
+  {
+   "sec": "ap",
+   "id": "ap-tomato",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "టమాటా, ఉల్లి రైతుల నుంచి ప్రభుత్వ కొనుగోళ్లు",
+   "body_te": "ధరలు తగ్గిన మార్కెట్లలో రైతుల నుంచి టమాటా, ఉల్లిని నేరుగా కొనాలని వ్యవసాయ మంత్రి అచ్చెన్నాయుడు అధికారులను ఆదేశించారు. వాటిని రైతు బజార్లలో లాభనష్టాలు లేకుండా అమ్ముతారు. ఇప్పటివరకు 2,556 క్వింటాళ్ల ఉల్లి, 397.10 క్వింటాళ్ల టమాటా కొన్నట్లు మంత్రి తెలిపారు.",
+   "title": "AP buys tomatoes and onions from farmers",
+   "body": "Agriculture Minister K. Atchannaidu told officials to buy tomatoes and onions directly from farmers where prices are low. Rythu Bazaars will sell them without profit or loss. The minister said 2,556 quintals of onions and 397.10 quintals of tomatoes had been bought so far.",
+   "src": [
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/government-steps-in-to-stabilise-tomato-onion-prices-1157786"
+    },
+    {
+     "name": "Punjab Kesari (IANS)",
+     "url": "https://english.punjabkesari.com/india/andhra-ministers-assurance-to-farmers-amid-declining-prices-of-onions-tomatoes"
+    }
+   ],
+   "vis": "veg"
+  },
+  {
+   "sec": "ap",
+   "id": "ap-msme",
+   "pub": "2026-12-31",
+   "label": "summary",
+   "title_te": "చిన్న వ్యాపారాల బకాయి వివాదాలకు నాలుగు ప్రాంతీయ మండళ్లు",
+   "body_te": "చిన్న పరిశ్రమల చెల్లింపు వివాదాలను పరిష్కరించే మండళ్లను ఏపీ ప్రభుత్వం పునర్వ్యవస్థీకరించింది. రూ.50 లక్షల వరకు ఉన్న కేసులను విశాఖపట్నం, గుంటూరు, తిరుపతి, కర్నూలు మండళ్లు, అంతకంటే పెద్ద కేసులను రాష్ట్ర మండలి చూస్తాయి. పెండింగ్ కేసులకు మళ్లీ దరఖాస్తు, ఫీజు అవసరం లేదు.",
+   "title": "Four regional councils for small-business payment disputes",
+   "body": "Andhra Pradesh has reorganised the councils that settle payment disputes of small businesses. Councils in Visakhapatnam, Guntur, Tirupati and Kurnool take claims up to ₹50 lakh, and the state council takes larger ones. Pending cases need no new application or fee.",
+   "src": [
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/ap-govt-restructures-msme-dispute-councils-1157850"
+    },
+    {
+     "name": "Matrix News",
+     "url": "https://web.matrixnews.in/news/yb5etfpuvfkry/andhra-pradesh-restructures-councils-to-speed-small-business-payment-disputes"
+    }
+   ],
+   "vis": "briefcase"
   },
   {
    "sec": "ap",
@@ -256,25 +302,45 @@
    "vis": "water"
   },
   {
-   "sec": "ap",
-   "id": "ap-ai",
-   "pub": "2026-12-24",
+   "sec": "tg",
+   "id": "tg-cj",
+   "pub": "2026-12-31",
    "label": "summary",
-   "title_te": "ఏఐ నైపుణ్యాల విధానానికి ఏపీ కేబినెట్ ఆమోదం",
-   "body_te": "విద్య, నైపుణ్య శిక్షణలో కృత్రిమ మేధ (AI) వినియోగంపై కొత్త రాష్ట్ర విధానాన్ని కేబినెట్ ఆమోదించింది. దీని ద్వారా 50 లక్షల మందికి చేరువ కావాలన్నది లక్ష్యం.",
-   "title": "AP Cabinet clears an AI skills policy",
-   "body": "The Cabinet approved a new state policy on using artificial intelligence in education and skills training. It aims to reach 50 lakh people.",
+   "title_te": "తెలంగాణ హైకోర్టు కొత్త ప్రధాన న్యాయమూర్తి తపబ్రత చక్రవర్తి",
+   "body_te": "కలకత్తా హైకోర్టు న్యాయమూర్తి జస్టిస్ తపబ్రత చక్రవర్తి తెలంగాణ హైకోర్టు ప్రధాన న్యాయమూర్తిగా డిసెంబర్ 31న నియమితులయ్యారు. అక్టోబర్‌లో జస్టిస్ అపరేష్ కుమార్ సింగ్ సుప్రీంకోర్టుకు వెళ్లినప్పటి నుంచి ఈ పదవి ఖాళీగా ఉంది. తాత్కాలిక ప్రధాన న్యాయమూర్తి జస్టిస్ పి. శామ్ కోషీ ఢిల్లీ హైకోర్టు ప్రధాన న్యాయమూర్తిగా వెళ్తున్నారు.",
+   "title": "Telangana High Court gets a new Chief Justice",
+   "body": "Justice Tapabrata Chakraborty of the Calcutta High Court was named Chief Justice of the Telangana High Court on 31 December. The post had been vacant since Justice Aparesh Kumar Singh moved to the Supreme Court in October. Acting Chief Justice P. Sam Koshy goes to the Delhi High Court as Chief Justice.",
    "src": [
     {
-     "name": "The South First",
-     "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/"
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/tapabrata-chakraborty-appointed-chief-justice-of-telangana-high-court"
     },
     {
-     "name": "The Hans India",
-     "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471"
+     "name": "The Siasat Daily",
+     "url": "https://www.siasat.com/justice-tapabrata-chakraborty-appointed-telangana-hc-chief-justice-3611331/"
+    }
+   ]
+  },
+  {
+   "sec": "tg",
+   "id": "tg-mlc",
+   "pub": "2026-12-30",
+   "label": "summary",
+   "title_te": "రెండు పట్టభద్రుల ఎమ్మెల్సీ స్థానాల్లో 12.95 లక్షల ఓటర్లు",
+   "body_te": "రెండు పట్టభద్రుల ఎమ్మెల్సీ స్థానాల తుది ఓటర్ల జాబితా డిసెంబర్ 30న విడుదలైంది. మహబూబ్‌నగర్-రంగారెడ్డి-హైదరాబాద్‌లో 6,39,533 మంది, వరంగల్-ఖమ్మం-నల్గొండలో 6,55,588 మంది ఉన్నారు. పేరు లేనివారు నామినేషన్ల చివరి తేదీ వరకు ఫారం-18తో దరఖాస్తు చేయవచ్చు.",
+   "title": "12.95 lakh voters for two graduates’ MLC seats",
+   "body": "Final voter lists for two graduates’ MLC seats came out on 30 December. Mahabubnagar-Rangareddy-Hyderabad has 6,39,533 voters and Warangal-Khammam-Nalgonda has 6,55,588. Graduates not on the list can apply with Form 18 until the last day for nominations.",
+   "src": [
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/telangana-publishes-final-rolls-for-two-graduate-mlc-constituencies-with-12-95-lakh-voters"
+    },
+    {
+     "name": "The Siasat Daily",
+     "url": "https://www.siasat.com/12-95-lakh-eligible-for-two-telangana-graduate-mlc-seats-list-out-3610919/"
     }
    ],
-   "vis": "chip"
+   "vis": "ballot"
   },
   {
    "sec": "tg",
@@ -299,30 +365,6 @@
   },
   {
    "sec": "tg",
-   "id": "tg-ev",
-   "pub": "2026-12-29",
-   "label": "summary",
-   "title_te": "ఎలక్ట్రిక్ వాహనాలకు పన్ను మినహాయింపు 2027 చివరి వరకు",
-   "body_te": "ఎలక్ట్రిక్ వాహనాలకు రోడ్డు పన్ను, రిజిస్ట్రేషన్ ఫీజు 100% మినహాయింపును తెలంగాణ 2027 డిసెంబర్ 31 వరకు పొడిగించింది. నవంబర్ 30 నాటికి 2,33,675 వాహనాలకు ఈ ప్రయోజనం అందింది. ఈ నిర్ణయాన్ని అసెంబ్లీలో ప్రకటించారు.",
-   "title": "EV tax exemption extended to the end of 2027",
-   "body": "Telangana has extended its full road tax and registration fee waiver for electric vehicles to 31 December 2027. It had helped 2,33,675 vehicles by 30 November. The decision was announced in the Assembly.",
-   "src": [
-    {
-     "name": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-extends-ev-tax-exemption-for-one-more-year-2018561"
-    },
-    {
-     "name": "The Hans India",
-     "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-extends-100-road-tax-exemption-for-evs-till-dec-2027-1157458"
-    }
-   ],
-   "same": [
-    "t-2026-12-30-16-1"
-   ],
-   "vis": "road"
-  },
-  {
-   "sec": "tg",
    "id": "tg-drought",
    "pub": "2026-12-30",
    "label": "summary",
@@ -344,23 +386,27 @@
   },
   {
    "sec": "tg",
-   "id": "tg-scst",
+   "id": "tg-ev",
    "pub": "2026-12-29",
    "label": "summary",
-   "title_te": "ఎస్సీ, ఎస్టీలకు వేర్వేరు కమిషన్లు: బిల్లులకు ఆమోదం",
-   "body_te": "ఎస్సీ, ఎస్టీలకు వేర్వేరు కమిషన్లు ఏర్పాటు చేసే రెండు బిల్లులను తెలంగాణ అసెంబ్లీ డిసెంబర్ 29న ఆమోదించింది. ఇప్పటిదాకా రెండింటికీ ఒకే కమిషన్ ఉంది.",
-   "title": "Separate SC and ST commissions: bills passed",
-   "body": "The Telangana Assembly passed two bills on 29 December to set up separate commissions for Scheduled Castes and Scheduled Tribes. Until now one commission covered both.",
+   "title_te": "ఎలక్ట్రిక్ వాహనాలకు పన్ను మినహాయింపు 2027 చివరి వరకు",
+   "body_te": "ఎలక్ట్రిక్ వాహనాలకు రోడ్డు పన్ను, రిజిస్ట్రేషన్ ఫీజు 100% మినహాయింపును తెలంగాణ 2027 డిసెంబర్ 31 వరకు పొడిగించింది. నవంబర్ 30 నాటికి 2,33,675 వాహనాలకు ఈ ప్రయోజనం అందింది. ఈ నిర్ణయాన్ని అసెంబ్లీలో ప్రకటించారు.",
+   "title": "EV tax exemption extended to the end of 2027",
+   "body": "Telangana has extended its full road tax and registration fee waiver for electric vehicles to 31 December 2027. It had helped 2,33,675 vehicles by 30 November. The decision was announced in the Assembly.",
    "src": [
     {
-     "name": "Telangana Today",
-     "url": "https://telanganatoday.com/telangana-assembly-passes-bills-to-establish-separate-sc-st-commissions"
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-extends-ev-tax-exemption-for-one-more-year-2018561"
     },
     {
-     "name": "The Morning Voice",
-     "url": "https://tmv.in/article/telangana-assembly-passes-bhu-bharati-sc-st-bills-land-re-survey-targets-january-31-deadline"
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-extends-100-road-tax-exemption-for-evs-till-dec-2027-1157458"
     }
-   ]
+   ],
+   "same": [
+    "t-2026-12-30-16-1"
+   ],
+   "vis": "road"
   },
   {
    "sec": "politics",
@@ -1112,51 +1158,52 @@
   {
    "sec": "weather",
    "id": "we-hyd",
-   "pub": "2026-12-31",
+   "pub": "2027-01-01",
    "label": "summary",
    "title_te": "హైదరాబాద్: ఉదయం పొగమంచు, పగలు 32°C",
-   "body_te": "డిసెంబర్ 31న హైదరాబాద్‌లో తెల్లవారుజామున పొగమంచు ఉంటుందని భారత వాతావరణ శాఖ (IMD) అంచనా. కనిష్ఠం 20°C, గరిష్ఠం 32°C ఉండవచ్చు.",
+   "body_te": "జనవరి 1న హైదరాబాద్‌లో తెల్లవారుజామున పొగమంచు ఉంటుందని భారత వాతావరణ శాఖ (IMD) అంచనా. కనిష్ఠం 20°C, గరిష్ఠం 32°C ఉండవచ్చు.",
    "title": "Hyderabad: morning fog, 32°C by day",
-   "body": "The India Meteorological Department (IMD) expects fog or mist in Hyderabad early on 31 December. The low is about 20°C and the high about 32°C.",
+   "body": "The India Meteorological Department (IMD) expects fog or mist in Hyderabad early on 1 January. The low is about 20°C and the high about 32°C.",
    "src": [
     {
      "name": "The South First (IMD)",
-     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-31-december/"
+     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-1-january-2/"
     }
    ]
   },
   {
    "sec": "weather",
    "id": "we-amv",
-   "pub": "2026-12-31",
+   "pub": "2027-01-01",
    "label": "summary",
    "title_te": "అమరావతి: పాక్షికంగా మేఘాలు, 33°C",
-   "body_te": "డిసెంబర్ 31న అమరావతిలో పాక్షికంగా మేఘాలు, మసక వాతావరణం ఉంటుందని IMD అంచనా. కనిష్ఠం 24°C, గరిష్ఠం 33°C. ఎలాంటి హెచ్చరికా లేదు.",
+   "body_te": "జనవరి 1న అమరావతిలో పాక్షికంగా మేఘాలు, మసక వాతావరణం ఉంటుందని IMD అంచనా. కనిష్ఠం 23°C, గరిష్ఠం 33°C. ఎలాంటి హెచ్చరికా లేదు.",
    "title": "Amaravati: partly cloudy, 33°C",
-   "body": "IMD expects partly cloudy skies with haze in Amaravati on 31 December. The low is about 24°C and the high about 33°C. There is no warning.",
+   "body": "IMD expects partly cloudy skies with haze in Amaravati on 1 January. The low is about 23°C and the high about 33°C. There is no warning.",
    "src": [
     {
      "name": "The South First (IMD)",
-     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-31-december/"
+     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-1-january-2/"
     }
    ],
    "vis": "sun"
   },
   {
    "sec": "weather",
-   "id": "we-tgfog",
-   "pub": "2026-12-30",
+   "id": "we-tgcool",
+   "pub": "2026-12-31",
    "label": "summary",
-   "title_te": "తెలంగాణలో మరో నాలుగు రోజులు ఉదయం పొగమంచు",
-   "body_te": "తెలంగాణలోని పలు జిల్లాల్లో ఉదయం 5 నుంచి 9 గంటల మధ్య దట్టమైన పొగమంచు ఉండవచ్చని \"తెలంగాణ వెదర్‌మ్యాన్\" అంచనా వేశారు. ఇది IMD ప్రకటన కాదు. ఉదయం ప్రయాణాల్లో జాగ్రత్తగా ఉండండి.",
-   "title": "Morning fog in Telangana for four more days",
-   "body": "The forecaster known as Telangana Weatherman expects dense fog between 5 and 9 am in many Telangana districts. This is not an IMD bulletin. Take care on early morning journeys.",
+   "title_te": "జనవరి 2 నుంచి హైదరాబాద్‌లో కొంచెం చల్లటి రాత్రులు",
+   "body_te": "జనవరి 2 నుంచి 6 వరకు హైదరాబాద్‌లో రాత్రి ఉష్ణోగ్రత 14-17°C ఉండవచ్చని \"తెలంగాణ వెదర్‌మ్యాన్\" అంచనా వేశారు. తూర్పు తెలంగాణలో కొన్ని చోట్ల ఉదయం పొగమంచు కొనసాగవచ్చు. ఇది IMD ప్రకటన కాదు.",
+   "title": "Slightly cooler nights in Hyderabad from 2 January",
+   "body": "The forecaster known as Telangana Weatherman expects night temperatures of 14-17°C in Hyderabad from 2 to 6 January. Morning fog may continue in parts of East Telangana. This is not an IMD bulletin.",
    "src": [
     {
      "name": "The Pioneer",
-     "url": "https://dailypioneer.com/telangana/dense-morning-fog-to-continue-in-telangana-on-december-31-warm-nights-to-continue"
+     "url": "https://dailypioneer.com/telangana/hyderabad-weather-warm-new-year-temperatures-dip-after-january-2"
     }
-   ]
+   ],
+   "vis": "cold"
   }
  ]
 }
