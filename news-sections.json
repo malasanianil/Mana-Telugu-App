@@ -6,7 +6,7 @@
    "en": "Government: India",
    "freq_te": "రోజూ",
    "freq": "daily",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "ap",
@@ -14,7 +14,7 @@
    "en": "Government: Andhra Pradesh",
    "freq_te": "రోజూ",
    "freq": "daily",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "tg",
@@ -22,7 +22,7 @@
    "en": "Government: Telangana",
    "freq_te": "రోజూ",
    "freq": "daily",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "politics",
@@ -48,7 +48,7 @@
    "en": "Entertainment",
    "freq_te": "వారానికి 2–3 సార్లు",
    "freq": "2–3 times a week",
-   "updated": "2026-12-31"
+   "updated": "2027-01-02"
   },
   {
    "id": "social",
@@ -56,7 +56,7 @@
    "en": "Social life",
    "freq_te": "వారానికి 2–3 సార్లు",
    "freq": "2–3 times a week",
-   "updated": "2026-12-31"
+   "updated": "2027-01-02"
   },
   {
    "id": "health",
@@ -97,10 +97,35 @@
    "en": "Weather",
    "freq_te": "రోజూ",
    "freq": "daily",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   }
  ],
  "items": [
+  {
+   "sec": "india",
+   "id": "in-girmitiya",
+   "pub": "2027-01-02",
+   "label": "summary",
+   "title_te": "కోల్‌కతాలో తొలి గిర్మిటియా క్రీడలు జనవరి 3 నుంచి",
+   "body_te": "తొలి ప్రపంచ గిర్మిటియా క్రీడలు జనవరి 3 నుంచి 5 వరకు కోల్‌కతాలో జరుగుతాయి. బ్రిటిష్ కాలంలో ఒప్పంద కూలీలుగా విదేశాలకు వెళ్లిన భారతీయుల వారసులు 12 దేశాల నుంచి పాల్గొంటారు. అథ్లెటిక్స్, ఈత, ఫుట్‌బాల్ పోటీలు ఉంటాయి.",
+   "title": "First Girmitiya Games in Kolkata from 3 January",
+   "body": "The first World Girmitiya Games run from 3 to 5 January in Kolkata. Descendants of Indians who went abroad as contract labourers under British rule will take part from 12 countries. There are contests in athletics, swimming and football.",
+   "src": [
+    {
+     "name": "Press Information Bureau",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354912&reg=48&lang=2"
+    },
+    {
+     "name": "Press Information Bureau (Hindi, 2 January)",
+     "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358415"
+    },
+    {
+     "name": "The Daily Jagran",
+     "url": "https://www.thedailyjagran.com/sports/news/world-girmitiya-games-2027-who-are-girmitiyas-know-its-history-sports-and-participation-criteria-10341995"
+    }
+   ],
+   "vis": "globe"
+  },
   {
    "sec": "india",
    "id": "in-steel",
@@ -178,19 +203,27 @@
    "vis": "chip"
   },
   {
-   "sec": "india",
-   "id": "in-rao",
-   "pub": "2026-12-31",
+   "sec": "ap",
+   "id": "ap-pension",
+   "pub": "2027-01-01",
    "label": "summary",
-   "title_te": "గణాంక శాస్త్రవేత్తలకు జాతీయ అవార్డు: జనవరి 31 వరకు నామినేషన్లు",
-   "body_te": "సి.ఆర్. రావు జాతీయ గణాంక అవార్డు-2027కు జనవరి 1 నుంచి 31 వరకు నామినేషన్లు పంపవచ్చు. 45 ఏళ్ల లోపు భారతీయ గణాంక శాస్త్రవేత్తలు అర్హులు. awards.gov.in ద్వారానే దరఖాస్తు చేయాలి.",
-   "title": "National statistics award: nominations until 31 January",
-   "body": "Nominations for the C. R. Rao National Statistics Award 2027 are open from 1 to 31 January. Indian statisticians under 45 can be nominated, only through awards.gov.in.",
+   "title_te": "తొలి రోజే 53.51 లక్షల మందికి పింఛన్లు",
+   "body_te": "ఎన్టీఆర్ భరోసా పింఛన్లను ప్రభుత్వం ఒక రోజు ముందుగా, డిసెంబర్ 31న పంపిణీ చేసింది. 61,40,652 మందిలో 53,51,065 మందికి, అంటే 87 శాతం మందికి ఆ రోజే అందాయి. మిగిలినవారికి జనవరి 2న ఇస్తామని మంత్రి కొండపల్లి శ్రీనివాస్ తెలిపారు.",
+   "title": "53.51 lakh people get pensions on the first day",
+   "body": "Andhra Pradesh paid NTR Bharosa pensions a day early, on 31 December. That day 53,51,065 of 61,40,652 people, or 87%, received them. Minister Kondapalli Srinivas said the rest would be paid on 2 January.",
    "src": [
     {
-     "name": "Press Information Bureau",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357631&reg=3&lang=1"
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/87-pensions-distributed-to-535-lakh-on-day-1-1158256"
+    },
+    {
+     "name": "The Hawk (IANS)",
+     "url": "https://www.thehawk.in/news/states-and-uts/andhra-pradesh/andhra-pradesh-disburses-social-security-pensions-a-day-before-new-year"
     }
+   ],
+   "vis": "people",
+   "same": [
+    "t-2027-01-01-06-2"
    ]
   },
   {
@@ -281,25 +314,25 @@
    "vis": "chip"
   },
   {
-   "sec": "ap",
-   "id": "ap-chintalapudi",
-   "pub": "2026-12-24",
+   "sec": "tg",
+   "id": "tg-buses",
+   "pub": "2027-01-01",
    "label": "summary",
-   "title_te": "చింతలపూడి ఎత్తిపోతల అంచనా రూ.8,051.88 కోట్లకు పెంపు",
-   "body_te": "చింతలపూడి ఎత్తిపోతల పథకం సవరించిన అంచనాకు కేబినెట్ ఆమోదం తెలిపింది. ఇది గతంలో రూ.5,728.82 కోట్లు ఉండేది. APSIDC ఎత్తిపోతల పథకాలకు మరో రూ.5,052 కోట్లు ఆమోదించింది.",
-   "title": "Chintalapudi lift irrigation cost revised to ₹8,051.88 crore",
-   "body": "The Cabinet approved a new estimate for the Chintalapudi lift irrigation scheme, up from ₹5,728.82 crore. It also cleared ₹5,052 crore for APSIDC lift irrigation schemes.",
+   "title_te": "ఐటీ కారిడార్‌కు 40 కొత్త బస్సులు",
+   "body_te": "సైబరాబాద్‌లో మూడు కొత్త సేవలతో 40 బస్సులు ప్రారంభమయ్యాయి. మియాపూర్, హైటెక్ సిటీ, గచ్చిబౌలి మీదుగా ఒక సర్క్యులర్ రూట్, బాచుపల్లి నుంచి వేవ్‌రాక్‌కు 195W, పటాన్‌చెరు నుంచి విమానాశ్రయానికి పుష్పక్ బస్సు ఉన్నాయి. 195W బస్సు ప్రతి 12 నిమిషాలకు ఒకటి ఉంటుంది.",
+   "title": "40 new buses for Hyderabad’s IT corridor",
+   "body": "Three new services with 40 buses have started in Cyberabad. They are a circular route through Miyapur, Hitec City and Gachibowli, route 195W from Bachupally to Waverock, and a Pushpak bus from Patancheru to the airport. Route 195W has a bus every 12 minutes.",
    "src": [
     {
-     "name": "The South First",
-     "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/"
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/cyberabad-launches-three-new-bus-services-with-40-buses-to-improve-it-corridor-connectivity"
     },
     {
      "name": "The Hans India",
-     "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471"
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/hyderabad-cyberabad-police-launches-40-buses-to-ease-traffic-1158398"
     }
    ],
-   "vis": "water"
+   "vis": "road"
   },
   {
    "sec": "tg",
@@ -362,27 +395,6 @@
     }
    ],
    "vis": "police"
-  },
-  {
-   "sec": "tg",
-   "id": "tg-drought",
-   "pub": "2026-12-30",
-   "label": "summary",
-   "title_te": "కరువు ఎదుర్కోవడానికి రూ.30,000 కోట్ల ప్యాకేజీ ప్రతిపాదన",
-   "body_te": "ఎల్ నినో ప్రభావాన్ని ఎదుర్కోవడానికి సీఎం రేవంత్ రెడ్డి అసెంబ్లీలో రూ.30,000 కోట్ల ప్యాకేజీ ప్రతిపాదించారు. ఫిబ్రవరి 8న 71 లక్షల మంది రైతులకు రూ.9,000 కోట్ల రైతు భరోసా జమ చేస్తామని చెప్పారు. దీనిపై BRS విమర్శ రాజకీయాల విభాగంలో ఉంది.",
-   "title": "₹30,000 crore package proposed to fight drought",
-   "body": "Chief Minister Revanth Reddy proposed a ₹30,000 crore package in the Assembly to deal with El Niño. He said ₹9,000 crore of Rythu Bharosa money will reach 71 lakh farmers on 8 February. BRS criticism is in the Politics section.",
-   "src": [
-    {
-     "name": "AP7AM",
-     "url": "https://www.ap7am.com/en/142562/telangana-cm-proposes-rs-30000-crore-package-to-tackle-el-nino"
-    },
-    {
-     "name": "Metro India",
-     "url": "https://www.metroindia.net/news/articlenews/rythu-bharosa-funds-on-february-48511"
-    }
-   ],
-   "vis": "water"
   },
   {
    "sec": "tg",
@@ -686,6 +698,29 @@
   },
   {
    "sec": "ent",
+   "id": "en-sankranti",
+   "pub": "2027-01-01",
+   "label": "summary",
+   "title_te": "సంక్రాంతి సినిమాలు: ఏది ఎప్పుడు?",
+   "body_te": "వెంకటేష్, కల్యాణ్ రామ్ నటించిన \"జనవరి 12 విడుదల\" 12న, చిరంజీవి \"కాక\" 13న థియేటర్లలోకి వస్తాయి. శ్రీ విష్ణు \"ఫ్యామిలీ ప్యాక్\", శర్వానంద్ \"జార్జ్ క్రిష్\" 14న విడుదలవుతాయి. తేదీలు మారవచ్చు.",
+   "title": "Sankranti films: which one opens when",
+   "body": "January 12 Vidudala with Venkatesh and Kalyan Ram opens on 12 January, and Chiranjeevi’s Kaaka on 13 January. Sree Vishnu’s Family Pack and Sharwanand’s George Krish open on 14 January. Dates may change.",
+   "src": [
+    {
+     "name": "Filmibeat",
+     "url": "https://www.filmibeat.com/telugu/news/2027/sankranti-2027-telugu-movies-release-list-542691.html"
+    },
+    {
+     "name": "MyTechPaper",
+     "url": "https://mytechpaper.com/sankranti-2027-telugu-movies-release-dates/"
+    }
+   ],
+   "same": [
+    "t-2027-01-02-06-12"
+   ]
+  },
+  {
+   "sec": "ent",
    "id": "en-mysaa",
    "pub": "2026-12-30",
    "label": "summary",
@@ -705,26 +740,6 @@
    ],
    "same": [
     "t-2026-12-28-06-10"
-   ]
-  },
-  {
-   "sec": "ent",
-   "id": "en-nandi",
-   "pub": "2026-12-15",
-   "label": "summary",
-   "title_te": "2017 నుంచి 2025 నంది అవార్డులు జనవరిలో తిరుపతిలో",
-   "body_te": "2017 నుంచి 2025 వరకు నంది అవార్డులను 2027 జనవరిలో తిరుపతిలో అందజేస్తారు. ఇకపై ఏటా అవార్డులు ఇస్తామని ఏపీ మంత్రి కందుల దుర్గేష్ చెప్పారు.",
-   "title": "Nandi Awards for 2017 to 2025 in Tirupati in January",
-   "body": "Nandi Awards for 2017 to 2025 will be presented in Tirupati in January 2027. Andhra Pradesh minister Kandula Durgesh said the awards will now be given every year.",
-   "src": [
-    {
-     "name": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nandi-awards-to-be-presented-annually-next-event-in-tirupati-in-january-2014254"
-    },
-    {
-     "name": "Hello Vizag",
-     "url": "https://news.hellovizag.in/andhra-pradesh-to-organise-tourism-festivals-across-the-state-from-january-2027"
-    }
    ]
   },
   {
@@ -752,45 +767,70 @@
    "vis": "ott"
   },
   {
-   "sec": "social",
-   "id": "so-numaish",
-   "pub": "2026-12-28",
+   "sec": "ent",
+   "id": "en-nandi",
+   "pub": "2026-12-15",
    "label": "summary",
-   "title_te": "హైదరాబాద్ నుమాయిష్ జనవరి 1 నుంచి",
-   "body_te": "86వ నుమాయిష్ హైదరాబాద్ నాంపల్లి ఎగ్జిబిషన్ గ్రౌండ్స్‌లో 2027 జనవరి 1 నుంచి ఫిబ్రవరి 15 వరకు జరుగుతుంది. సమయం సాయంత్రం 4 నుంచి రాత్రి 10:30 వరకు, వారాంతాలు, సెలవుల్లో 11 వరకు. సమయాలు మారవచ్చు.",
-   "title": "Hyderabad’s Numaish starts on 1 January",
-   "body": "The 86th Numaish runs from 1 January to 15 February 2027 at the Exhibition Grounds in Nampally. It is open from 4 pm to 10:30 pm, and to 11 pm on weekends and holidays. Timings may change.",
+   "title_te": "2017 నుంచి 2025 నంది అవార్డులు జనవరిలో తిరుపతిలో",
+   "body_te": "2017 నుంచి 2025 వరకు నంది అవార్డులను 2027 జనవరిలో తిరుపతిలో అందజేస్తారు. ఇకపై ఏటా అవార్డులు ఇస్తామని ఏపీ మంత్రి కందుల దుర్గేష్ చెప్పారు.",
+   "title": "Nandi Awards for 2017 to 2025 in Tirupati in January",
+   "body": "Nandi Awards for 2017 to 2025 will be presented in Tirupati in January 2027. Andhra Pradesh minister Kandula Durgesh said the awards will now be given every year.",
    "src": [
     {
-     "name": "Telangana Today",
-     "url": "https://telanganatoday.com/numaish-to-open-on-january-1"
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nandi-awards-to-be-presented-annually-next-event-in-tirupati-in-january-2014254"
     },
     {
-     "name": "Siasat",
-     "url": "https://www.siasat.com/exhibition-grounds-gear-up-for-numaish-2027-in-hyderabad-3606607/"
+     "name": "Hello Vizag",
+     "url": "https://news.hellovizag.in/andhra-pradesh-to-organise-tourism-festivals-across-the-state-from-january-2027"
     }
    ]
   },
   {
    "sec": "social",
-   "id": "so-tirudui",
-   "pub": "2026-12-25",
+   "id": "so-visakha",
+   "pub": "2027-01-01",
    "label": "summary",
-   "title_te": "తిరుడుయ్ పెడ్: సోరా తెగ వెదురు వాయిద్యం",
-   "body_te": "దక్షిణ ఒడిశాలోని సోరా ఆదివాసులు \"తిరుడుయ్ పెడ్\" అనే చిన్న వెదురు వాయిద్యాన్ని వాయిస్తారు. సంగీతానికే కాక, రైతులను పొలానికి పిలవడానికీ దీన్ని వాడతారు. వెదురు ముక్కలను కలపడానికి సాల్ ఆకులు ఉపయోగిస్తారు.",
-   "title": "Tirudui ped: a bamboo instrument of the Sora people",
-   "body": "The Sora, an Indigenous people of southern Odisha, play a small bamboo wind instrument called the Tirudui ped. It is used for music and also to call farmers to the fields. Sal leaves help join the bamboo pieces.",
+   "title_te": "విశాఖ ఉత్సవ్ జనవరి 3 వరకు",
+   "body_te": "విశాఖపట్నంలో మూడు రోజుల విశాఖ ఉత్సవ్ జనవరి 1న మొదలైంది. 2న చేనేత ఫ్యాషన్ షో, జోనితా గాంధీ సంగీత కార్యక్రమం, 3న బీచ్ క్రికెట్ ఫైనల్ ఉంటాయి. రుషికొండ బీచ్‌లో రోజూ సాయంత్రం 4 నుంచి 6 వరకు గాలిపటాల పండుగ, VMRDA పార్కులో పూల ప్రదర్శన ఉన్నాయి.",
+   "title": "Visakha Utsav runs until 3 January",
+   "body": "The three-day Visakha Utsav began in Visakhapatnam on 1 January. A handloom fashion show and a Jonita Gandhi concert are on the 2nd, and the beach cricket final is on the 3rd. There is a daily kite festival at Rushikonda Beach from 4 to 6 pm and a flower show at the VMRDA park.",
    "src": [
     {
-     "name": "Global Voices",
-     "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/"
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/visakhapatnam/visakha-utsav-2027-to-kick-off-from-today-1158219"
+    },
+    {
+     "name": "Hyderabad Mail",
+     "url": "https://hyderabadmail.com/visakha-utsav-2027-visakhapatnam-schedule/"
     }
    ],
-   "credit": "రచయిత / Author: Abhishek Kumar Dash, Global Voices. సంక్షిప్తం చేసి తెలుగులో రాశాం / Shortened and written in Telugu.",
-   "lic": {
-    "name": "CC BY 3.0",
-    "url": "https://creativecommons.org/licenses/by/3.0/"
-   }
+   "same": [
+    "t-2027-01-01-06-1"
+   ]
+  },
+  {
+   "sec": "social",
+   "id": "so-numaish",
+   "pub": "2027-01-01",
+   "label": "summary",
+   "title_te": "హైదరాబాద్ నుమాయిష్ మొదలైంది, టికెట్ రూ.50",
+   "body_te": "86వ నుమాయిష్ జనవరి 1న 1,500కు పైగా స్టాళ్లతో ప్రారంభమైంది; ఫిబ్రవరి 15 వరకు ఉంటుంది. ప్రవేశ రుసుము రూ.50, ఐదేళ్లలోపు పిల్లలకు ఉచితం. సమయం సాయంత్రం 4 నుంచి రాత్రి 10:30 వరకు, శని, ఆదివారాల్లో 11 వరకు.",
+   "title": "Hyderabad’s Numaish is open, entry ₹50",
+   "body": "The 86th Numaish opened on 1 January with more than 1,500 stalls and runs until 15 February. Entry is ₹50 and free for children under five. It is open from 4 pm to 10:30 pm, and to 11 pm on Saturdays and Sundays.",
+   "src": [
+    {
+     "name": "Telangana Today (IANS)",
+     "url": "https://telanganatoday.com/hyderabad-s-famous-annual-numaish-begins-with-fanfare"
+    },
+    {
+     "name": "Siasat",
+     "url": "https://www.siasat.com/exhibition-grounds-gear-up-for-numaish-2027-in-hyderabad-3606607/"
+    }
+   ],
+   "same": [
+    "t-2027-01-01-06-19"
+   ]
   },
   {
    "sec": "social",
@@ -812,6 +852,27 @@
     }
    ],
    "vis": "plane"
+  },
+  {
+   "sec": "social",
+   "id": "so-tirudui",
+   "pub": "2026-12-25",
+   "label": "summary",
+   "title_te": "తిరుడుయ్ పెడ్: సోరా తెగ వెదురు వాయిద్యం",
+   "body_te": "దక్షిణ ఒడిశాలోని సోరా ఆదివాసులు \"తిరుడుయ్ పెడ్\" అనే చిన్న వెదురు వాయిద్యాన్ని వాయిస్తారు. సంగీతానికే కాక, రైతులను పొలానికి పిలవడానికీ దీన్ని వాడతారు. వెదురు ముక్కలను కలపడానికి సాల్ ఆకులు ఉపయోగిస్తారు.",
+   "title": "Tirudui ped: a bamboo instrument of the Sora people",
+   "body": "The Sora, an Indigenous people of southern Odisha, play a small bamboo wind instrument called the Tirudui ped. It is used for music and also to call farmers to the fields. Sal leaves help join the bamboo pieces.",
+   "src": [
+    {
+     "name": "Global Voices",
+     "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/"
+    }
+   ],
+   "credit": "రచయిత / Author: Abhishek Kumar Dash, Global Voices. సంక్షిప్తం చేసి తెలుగులో రాశాం / Shortened and written in Telugu.",
+   "lic": {
+    "name": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/"
+   }
   },
   {
    "sec": "health",
@@ -1166,32 +1227,32 @@
   {
    "sec": "weather",
    "id": "we-hyd",
-   "pub": "2027-01-01",
+   "pub": "2027-01-02",
    "label": "summary",
-   "title_te": "హైదరాబాద్: ఉదయం పొగమంచు, పగలు 32°C",
-   "body_te": "జనవరి 1న హైదరాబాద్‌లో తెల్లవారుజామున పొగమంచు ఉంటుందని భారత వాతావరణ శాఖ (IMD) అంచనా. కనిష్ఠం 20°C, గరిష్ఠం 32°C ఉండవచ్చు.",
-   "title": "Hyderabad: morning fog, 32°C by day",
-   "body": "The India Meteorological Department (IMD) expects fog or mist in Hyderabad early on 1 January. The low is about 20°C and the high about 32°C.",
+   "title_te": "హైదరాబాద్: ఉదయం పొగమంచు, పగలు 31°C",
+   "body_te": "జనవరి 2న హైదరాబాద్‌లో తెల్లవారుజామున పొగమంచు ఉంటుందని భారత వాతావరణ శాఖ (IMD) అంచనా. కనిష్ఠం 21°C, గరిష్ఠం 31°C ఉండవచ్చు.",
+   "title": "Hyderabad: morning fog, 31°C by day",
+   "body": "The India Meteorological Department (IMD) expects fog or mist in Hyderabad early on 2 January. The low is about 21°C and the high about 31°C.",
    "src": [
     {
      "name": "The South First (IMD)",
-     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-1-january-2/"
+     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-2-january-2/"
     }
    ]
   },
   {
    "sec": "weather",
    "id": "we-amv",
-   "pub": "2027-01-01",
+   "pub": "2027-01-02",
    "label": "summary",
-   "title_te": "అమరావతి: పాక్షికంగా మేఘాలు, 33°C",
-   "body_te": "జనవరి 1న అమరావతిలో పాక్షికంగా మేఘాలు, మసక వాతావరణం ఉంటుందని IMD అంచనా. కనిష్ఠం 23°C, గరిష్ఠం 33°C. ఎలాంటి హెచ్చరికా లేదు.",
-   "title": "Amaravati: partly cloudy, 33°C",
-   "body": "IMD expects partly cloudy skies with haze in Amaravati on 1 January. The low is about 23°C and the high about 33°C. There is no warning.",
+   "title_te": "అమరావతి: పాక్షికంగా మేఘాలు, 32°C",
+   "body_te": "జనవరి 2న అమరావతిలో పాక్షికంగా మేఘాలు, మసక వాతావరణం ఉంటుందని IMD అంచనా. కనిష్ఠం 22°C, గరిష్ఠం 32°C. ఎలాంటి హెచ్చరికా లేదు.",
+   "title": "Amaravati: partly cloudy, 32°C",
+   "body": "IMD expects partly cloudy skies with haze in Amaravati on 2 January. The low is about 22°C and the high about 32°C. There is no warning.",
    "src": [
     {
      "name": "The South First (IMD)",
-     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-1-january-2/"
+     "url": "https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-2-january-2/"
     }
    ],
    "vis": "sun"
